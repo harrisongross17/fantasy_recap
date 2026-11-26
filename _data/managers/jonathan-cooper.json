@@ -13,17 +13,17 @@
   "runner_ups": [],
   "playoff_appearances": 4,
   "career": {
-    "record": "85-98",
-    "win_pct": 46.4,
+    "record": "85-99",
+    "win_pct": 46.2,
     "playoff_record": "4-2",
-    "ppg": "108.77"
+    "ppg": "108.59"
   },
   "seasons": [
     {
       "year": 2026,
-      "record": "7-3",
-      "pf": "1245.00",
-      "ppg": "124.50",
+      "record": "7-4",
+      "pf": "1321.46",
+      "ppg": "120.13",
       "finish": "In progress"
     },
     {
@@ -186,11 +186,11 @@
     },
     {
       "opponent": "Jimmy Miller",
-      "record": "2-9",
-      "win_pct": 18.2,
-      "meetings": 11,
+      "record": "2-10",
+      "win_pct": 16.7,
+      "meetings": 12,
       "playoff_meetings": 0,
-      "last": "2026 wk 3: 134.94–101.72 W",
+      "last": "2026 wk 11: 76.46–119.30 L",
       "current": true
     },
     {
@@ -293,14 +293,14 @@
   },
   "season": {
     "year": 2026,
-    "through_week": 10,
+    "through_week": 11,
     "division": "Blacks",
-    "record": "7-3",
+    "record": "7-4",
     "rank": 2,
     "power_rank": 2,
-    "power_change": -1,
-    "playoff_pct": 89.6,
-    "pf": "1245.00",
+    "power_change": 0,
+    "playoff_pct": 81.6,
+    "pf": "1321.46",
     "weeks": [
       {
         "week": 1,
@@ -401,13 +401,23 @@
         "projected": "121.13",
         "bench": "14.96",
         "bar": 66
+      },
+      {
+        "week": 11,
+        "result": "L",
+        "score": "76.46",
+        "opp": "Jimmy Miller",
+        "opp_score": "119.30",
+        "projected": "109.59",
+        "bench": "4.70",
+        "bar": 38
       }
     ],
     "luck": {
-      "all_play_record": "53-37",
-      "expected_wins": 5.89,
-      "luck": 1.11,
-      "points_against_vs_league_avg": -81.3,
+      "all_play_record": "54-45",
+      "expected_wins": 6.0,
+      "luck": 1.0,
+      "points_against_vs_league_avg": -67.48,
       "wins_below_median": 3,
       "losses_above_median": 2
     },
@@ -419,8 +429,8 @@
           {
             "name": "Dalton Schultz",
             "pos": "TE",
-            "since": "0.00",
-            "started": "0.00"
+            "since": "2.10",
+            "started": "2.10"
           }
         ],
         "dropped": [],
@@ -447,7 +457,7 @@
           {
             "name": "Jordan Mason",
             "pos": "RB",
-            "since": "5.90",
+            "since": "10.60",
             "started": "5.90"
           }
         ],
@@ -475,7 +485,7 @@
           {
             "name": "Buccaneers D/ST",
             "pos": "D/ST",
-            "since": "26.00",
+            "since": "25.00",
             "started": "26.00"
           }
         ],
@@ -504,7 +514,7 @@
           {
             "name": "Texans D/ST",
             "pos": "D/ST",
-            "since": "17.00",
+            "since": "32.00",
             "now_on": "Cooking Ws"
           }
         ],
@@ -518,7 +528,7 @@
           {
             "name": "Will Shipley",
             "pos": "RB",
-            "since": "0.00",
+            "since": "0.90",
             "now_on": "Free agent"
           }
         ],
@@ -531,7 +541,7 @@
           {
             "name": "Will Shipley",
             "pos": "RB",
-            "since": "8.30",
+            "since": "9.20",
             "started": "8.30"
           }
         ],
@@ -560,7 +570,7 @@
         "overall": 3,
         "player": "Ja'Marr Chase",
         "pos": "WR",
-        "points": "193.80",
+        "points": "201.90",
         "rank": "WR1 → WR3",
         "value": -2,
         "kept": true
@@ -571,8 +581,8 @@
         "player": "Jeremiyah Love",
         "pos": "RB",
         "points": "53.40",
-        "rank": "RB11 → RB34",
-        "value": -23,
+        "rank": "RB11 → RB37",
+        "value": -26,
         "kept": true
       },
       {
@@ -581,8 +591,8 @@
         "player": "Kenneth Walker III",
         "pos": "RB",
         "points": "196.40",
-        "rank": "RB13 → RB4",
-        "value": 9,
+        "rank": "RB13 → RB5",
+        "value": 8,
         "kept": true
       },
       {
@@ -590,9 +600,9 @@
         "overall": 38,
         "player": "Breece Hall",
         "pos": "RB",
-        "points": "69.00",
-        "rank": "RB18 → RB28",
-        "value": -10,
+        "points": "88.00",
+        "rank": "RB18 → RB26",
+        "value": -8,
         "kept": true
       },
       {
@@ -600,9 +610,9 @@
         "overall": 43,
         "player": "Tee Higgins",
         "pos": "WR",
-        "points": "171.40",
-        "rank": "WR21 → WR8",
-        "value": 13,
+        "points": "183.70",
+        "rank": "WR21 → WR5",
+        "value": 16,
         "kept": true
       },
       {
@@ -610,7 +620,7 @@
         "overall": 58,
         "player": "Jayden Daniels",
         "pos": "QB",
-        "points": "135.96",
+        "points": "153.02",
         "rank": "QB3 → QB9",
         "value": -6,
         "kept": true
@@ -621,8 +631,8 @@
         "player": "Kyle Pitts Sr.",
         "pos": "TE",
         "points": "78.00",
-        "rank": "TE5 → TE13",
-        "value": -8,
+        "rank": "TE5 → TE15",
+        "value": -10,
         "kept": true
       },
       {
@@ -631,8 +641,8 @@
         "player": "Harold Fannin Jr.",
         "pos": "TE",
         "points": "118.40",
-        "rank": "TE9 → TE5",
-        "value": 4,
+        "rank": "TE9 → TE6",
+        "value": 3,
         "kept": true
       },
       {
@@ -641,8 +651,8 @@
         "player": "Matthew Golden",
         "pos": "WR",
         "points": "175.90",
-        "rank": "WR36 → WR6",
-        "value": 30,
+        "rank": "WR36 → WR7",
+        "value": 29,
         "kept": true
       },
       {
@@ -650,9 +660,9 @@
         "overall": 98,
         "player": "Texans D/ST",
         "pos": "D/ST",
-        "points": "46.00",
-        "rank": "D/ST1 → D/ST7",
-        "value": -6,
+        "points": "61.00",
+        "rank": "D/ST1 → D/ST5",
+        "value": -4,
         "kept": false
       },
       {
@@ -660,7 +670,7 @@
         "overall": 103,
         "player": "Brandon Aubrey",
         "pos": "K",
-        "points": "91.00",
+        "points": "101.00",
         "rank": "K1 → K3",
         "value": -2,
         "kept": true
@@ -671,8 +681,8 @@
         "player": "Rachaad White",
         "pos": "RB",
         "points": "75.90",
-        "rank": "RB40 → RB27",
-        "value": 13,
+        "rank": "RB40 → RB28",
+        "value": 12,
         "kept": true
       },
       {
@@ -681,8 +691,8 @@
         "player": "Wan'Dale Robinson",
         "pos": "WR",
         "points": "81.30",
-        "rank": "WR51 → WR34",
-        "value": 17,
+        "rank": "WR51 → WR38",
+        "value": 13,
         "kept": false
       },
       {
@@ -690,9 +700,9 @@
         "overall": 138,
         "player": "Patrick Mahomes",
         "pos": "QB",
-        "points": "177.40",
-        "rank": "QB14 → QB6",
-        "value": 8,
+        "points": "202.36",
+        "rank": "QB14 → QB5",
+        "value": 9,
         "kept": true
       },
       {
@@ -701,8 +711,8 @@
         "player": "Jerry Jeudy",
         "pos": "WR",
         "points": "48.20",
-        "rank": "WR57 → WR47",
-        "value": 10,
+        "rank": "WR57 → WR49",
+        "value": 8,
         "kept": false
       },
       {
@@ -721,7 +731,7 @@
         "name": "Jeremiyah Love",
         "pos": "RB",
         "status": "Injury Reserve",
-        "missed": 2,
+        "missed": 3,
         "storylines": [
           "on_ir",
           "still_out"
@@ -730,10 +740,18 @@
       {
         "name": "Kenneth Walker III",
         "pos": "RB",
-        "status": "Questionable",
-        "missed": 1,
+        "status": "Out",
+        "missed": 2,
         "storylines": [
-          "returning",
+          "still_out"
+        ]
+      },
+      {
+        "name": "Harold Fannin Jr.",
+        "pos": "TE",
+        "status": "Questionable",
+        "missed": 0,
+        "storylines": [
           "newly_injured"
         ]
       }

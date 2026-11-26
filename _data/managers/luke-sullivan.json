@@ -12,17 +12,17 @@
   ],
   "playoff_appearances": 1,
   "career": {
-    "record": "72-97",
-    "win_pct": 42.6,
+    "record": "72-98",
+    "win_pct": 42.4,
     "playoff_record": "1-1",
-    "ppg": "108.08"
+    "ppg": "107.97"
   },
   "seasons": [
     {
       "year": 2026,
-      "record": "5-5",
-      "pf": "1157.36",
-      "ppg": "115.74",
+      "record": "5-6",
+      "pf": "1246.06",
+      "ppg": "113.28",
       "finish": "In progress"
     },
     {
@@ -169,11 +169,11 @@
     },
     {
       "opponent": "Kevin Mangus",
-      "record": "8-7",
-      "win_pct": 53.3,
-      "meetings": 15,
+      "record": "8-8",
+      "win_pct": 50.0,
+      "meetings": 16,
       "playoff_meetings": 0,
-      "last": "2026 wk 3: 155.50–124.60 W",
+      "last": "2026 wk 11: 88.70–97.00 L",
       "current": true
     },
     {
@@ -267,14 +267,14 @@
   },
   "season": {
     "year": 2026,
-    "through_week": 10,
+    "through_week": 11,
     "division": "Blacks",
-    "record": "5-5",
+    "record": "5-6",
     "rank": 5,
-    "power_rank": 5,
-    "power_change": 1,
-    "playoff_pct": 27.7,
-    "pf": "1157.36",
+    "power_rank": 7,
+    "power_change": -2,
+    "playoff_pct": 16.6,
+    "pf": "1246.06",
     "weeks": [
       {
         "week": 1,
@@ -375,17 +375,90 @@
         "projected": "125.15",
         "bench": "0.00",
         "bar": 57
+      },
+      {
+        "week": 11,
+        "result": "L",
+        "score": "88.70",
+        "opp": "Kevin Mangus",
+        "opp_score": "97.00",
+        "projected": "95.11",
+        "bench": "2.84",
+        "bar": 44
       }
     ],
     "luck": {
-      "all_play_record": "37-53",
-      "expected_wins": 4.11,
-      "luck": 0.89,
-      "points_against_vs_league_avg": -24.2,
+      "all_play_record": "40-59",
+      "expected_wins": 4.44,
+      "luck": 0.56,
+      "points_against_vs_league_avg": -32.68,
       "wins_below_median": 1,
       "losses_above_median": 0
     },
     "moves": [
+      {
+        "week": 11,
+        "date": "11/22",
+        "added": [
+          {
+            "name": "Adonai Mitchell",
+            "pos": "WR",
+            "since": "5.00",
+            "started": "5.00"
+          }
+        ],
+        "dropped": [
+          {
+            "name": "Drew Lock",
+            "pos": "QB",
+            "since": "0.00",
+            "now_on": "Free agent"
+          }
+        ],
+        "net": "5.00"
+      },
+      {
+        "week": 11,
+        "date": "11/22",
+        "added": [
+          {
+            "name": "Braelon Allen",
+            "pos": "RB",
+            "since": "9.40",
+            "started": "9.40"
+          }
+        ],
+        "dropped": [
+          {
+            "name": "Kenyon Sadiq",
+            "pos": "TE",
+            "since": "6.00",
+            "now_on": "Free agent"
+          }
+        ],
+        "net": "3.40"
+      },
+      {
+        "week": 11,
+        "date": "11/22",
+        "added": [
+          {
+            "name": "Kenny Gainwell",
+            "pos": "RB",
+            "since": "9.90",
+            "started": "9.90"
+          }
+        ],
+        "dropped": [
+          {
+            "name": "Ravens D/ST",
+            "pos": "D/ST",
+            "since": "9.00",
+            "now_on": "Free agent"
+          }
+        ],
+        "net": "0.90"
+      },
       {
         "week": 10,
         "date": "11/11",
@@ -414,19 +487,19 @@
           {
             "name": "Tyler Bass",
             "pos": "K",
-            "since": "36.00",
-            "started": "36.00"
+            "since": "53.00",
+            "started": "53.00"
           }
         ],
         "dropped": [
           {
             "name": "Eddy Pineiro",
             "pos": "K",
-            "since": "16.00",
+            "since": "21.00",
             "now_on": "Free agent"
           }
         ],
-        "net": "20.00"
+        "net": "32.00"
       },
       {
         "week": 4,
@@ -435,7 +508,7 @@
           {
             "name": "Ravens D/ST",
             "pos": "D/ST",
-            "since": "23.00",
+            "since": "32.00",
             "started": "21.00"
           }
         ],
@@ -447,7 +520,7 @@
             "now_on": "Free agent"
           }
         ],
-        "net": "23.00"
+        "net": "32.00"
       }
     ],
     "trades": [],
@@ -468,8 +541,8 @@
         "player": "Drake London",
         "pos": "WR",
         "points": "138.50",
-        "rank": "WR7 → WR12",
-        "value": -5,
+        "rank": "WR7 → WR16",
+        "value": -9,
         "kept": true
       },
       {
@@ -478,8 +551,8 @@
         "player": "Josh Jacobs",
         "pos": "RB",
         "points": "43.80",
-        "rank": "RB14 → RB39",
-        "value": -25,
+        "rank": "RB14 → RB40",
+        "value": -26,
         "kept": true
       },
       {
@@ -488,8 +561,8 @@
         "player": "Kyren Williams",
         "pos": "RB",
         "points": "164.30",
-        "rank": "RB17 → RB9",
-        "value": 8,
+        "rank": "RB17 → RB13",
+        "value": 4,
         "kept": true
       },
       {
@@ -497,9 +570,9 @@
         "overall": 46,
         "player": "Ladd McConkey",
         "pos": "WR",
-        "points": "51.60",
-        "rank": "WR22 → WR46",
-        "value": -24,
+        "points": "72.30",
+        "rank": "WR22 → WR42",
+        "value": -20,
         "kept": true
       },
       {
@@ -507,9 +580,9 @@
         "overall": 55,
         "player": "Tyler Warren",
         "pos": "TE",
-        "points": "86.50",
-        "rank": "TE4 → TE10",
-        "value": -6,
+        "points": "89.70",
+        "rank": "TE4 → TE12",
+        "value": -8,
         "kept": true
       },
       {
@@ -518,8 +591,8 @@
         "player": "Courtland Sutton",
         "pos": "WR",
         "points": "63.60",
-        "rank": "WR30 → WR42",
-        "value": -12,
+        "rank": "WR30 → WR43",
+        "value": -13,
         "kept": true
       },
       {
@@ -527,7 +600,7 @@
         "overall": 75,
         "player": "Bo Nix",
         "pos": "QB",
-        "points": "130.80",
+        "points": "142.30",
         "rank": "QB7 → QB10",
         "value": -3,
         "kept": true
@@ -558,8 +631,8 @@
         "player": "KC Concepcion",
         "pos": "WR",
         "points": "100.10",
-        "rank": "WR46 → WR24",
-        "value": 22,
+        "rank": "WR46 → WR27",
+        "value": 19,
         "kept": true
       },
       {
@@ -568,8 +641,8 @@
         "player": "Brian Robinson Jr.",
         "pos": "RB",
         "points": "53.10",
-        "rank": "RB38 → RB35",
-        "value": 3,
+        "rank": "RB38 → RB38",
+        "value": 0,
         "kept": false
       },
       {
@@ -577,19 +650,19 @@
         "overall": 126,
         "player": "Kenyon Sadiq",
         "pos": "TE",
-        "points": "56.10",
+        "points": "62.10",
         "rank": "TE16 → TE16",
         "value": 0,
-        "kept": true
+        "kept": false
       },
       {
         "round": 14,
         "overall": 135,
         "player": "Broncos D/ST",
         "pos": "D/ST",
-        "points": "56.00",
-        "rank": "D/ST3 → D/ST5",
-        "value": -2,
+        "points": "68.00",
+        "rank": "D/ST3 → D/ST3",
+        "value": 0,
         "kept": true
       },
       {
@@ -597,7 +670,7 @@
         "overall": 146,
         "player": "Caleb Williams",
         "pos": "QB",
-        "points": "110.34",
+        "points": "124.68",
         "rank": "QB15 → QB11",
         "value": 4,
         "kept": true
@@ -607,7 +680,7 @@
         "overall": 155,
         "player": "Eddy Pineiro",
         "pos": "K",
-        "points": "57.00",
+        "points": "62.00",
         "rank": "K8 → K9",
         "value": -1,
         "kept": false
@@ -615,21 +688,21 @@
     ],
     "injuries": [
       {
-        "name": "Ladd McConkey",
-        "pos": "WR",
-        "status": "Questionable",
-        "missed": 2,
-        "storylines": [
-          "returning"
-        ]
-      },
-      {
         "name": "Josh Jacobs",
         "pos": "RB",
         "status": "Out",
         "missed": 1,
         "storylines": [
           "still_out"
+        ]
+      },
+      {
+        "name": "Jaxon Smith-Njigba",
+        "pos": "WR",
+        "status": "Questionable",
+        "missed": 0,
+        "storylines": [
+          "newly_injured"
         ]
       }
     ]
