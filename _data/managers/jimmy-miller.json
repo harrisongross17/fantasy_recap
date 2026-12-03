@@ -15,17 +15,17 @@
   ],
   "playoff_appearances": 3,
   "career": {
-    "record": "49-37",
-    "win_pct": 57.0,
+    "record": "49-38",
+    "win_pct": 56.3,
     "playoff_record": "4-2",
-    "ppg": "120.14"
+    "ppg": "120.10"
   },
   "seasons": [
     {
       "year": 2026,
-      "record": "5-6",
-      "pf": "1206.68",
-      "ppg": "109.70",
+      "record": "5-7",
+      "pf": "1323.52",
+      "ppg": "110.29",
       "finish": "In progress"
     },
     {
@@ -102,21 +102,21 @@
       "current": true
     },
     {
+      "opponent": "Ben Fuller",
+      "record": "3-9",
+      "win_pct": 25.0,
+      "meetings": 12,
+      "playoff_meetings": 0,
+      "last": "2026 wk 12: 116.84–118.64 L",
+      "current": true
+    },
+    {
       "opponent": "Michael Luisi",
       "record": "6-6",
       "win_pct": 50.0,
       "meetings": 12,
       "playoff_meetings": 1,
       "last": "2026 wk 5: 72.50–143.94 L",
-      "current": true
-    },
-    {
-      "opponent": "Ben Fuller",
-      "record": "3-8",
-      "win_pct": 27.3,
-      "meetings": 11,
-      "playoff_meetings": 0,
-      "last": "2026 wk 4: 94.42–156.52 L",
       "current": true
     },
     {
@@ -201,14 +201,14 @@
   },
   "season": {
     "year": 2026,
-    "through_week": 11,
+    "through_week": 12,
     "division": "Blacks",
-    "record": "5-6",
-    "rank": 7,
-    "power_rank": 6,
-    "power_change": 3,
-    "playoff_pct": 16.1,
-    "pf": "1206.68",
+    "record": "5-7",
+    "rank": 8,
+    "power_rank": 7,
+    "power_change": -1,
+    "playoff_pct": 6.5,
+    "pf": "1323.52",
     "weeks": [
       {
         "week": 1,
@@ -319,23 +319,33 @@
         "projected": "124.95",
         "bench": "6.88",
         "bar": 60
+      },
+      {
+        "week": 12,
+        "result": "L",
+        "score": "116.84",
+        "opp": "Ben Fuller",
+        "opp_score": "118.64",
+        "projected": "119.43",
+        "bench": "46.88",
+        "bar": 58
       }
     ],
     "luck": {
-      "all_play_record": "37-62",
-      "expected_wins": 4.11,
-      "luck": 0.89,
-      "points_against_vs_league_avg": 28.82,
+      "all_play_record": "40-68",
+      "expected_wins": 4.44,
+      "luck": 0.56,
+      "points_against_vs_league_avg": 23.63,
       "wins_below_median": 2,
       "losses_above_median": 0
     },
     "moves": [
       {
-        "week": 12,
-        "date": "11/25",
+        "week": 13,
+        "date": "12/3",
         "added": [
           {
-            "name": "Giants D/ST",
+            "name": "Lions D/ST",
             "pos": "D/ST",
             "since": "0.00",
             "started": "0.00"
@@ -343,13 +353,34 @@
         ],
         "dropped": [
           {
-            "name": "Lions D/ST",
+            "name": "Giants D/ST",
             "pos": "D/ST",
             "since": "0.00",
             "now_on": "Free agent"
           }
         ],
         "net": "0.00"
+      },
+      {
+        "week": 12,
+        "date": "11/25",
+        "added": [
+          {
+            "name": "Giants D/ST",
+            "pos": "D/ST",
+            "since": "6.00",
+            "started": "6.00"
+          }
+        ],
+        "dropped": [
+          {
+            "name": "Lions D/ST",
+            "pos": "D/ST",
+            "since": "0.00",
+            "now_on": "Saquon Deez Nuts Some Moore"
+          }
+        ],
+        "net": "6.00"
       },
       {
         "week": 11,
@@ -366,11 +397,11 @@
           {
             "name": "Commanders D/ST",
             "pos": "D/ST",
-            "since": "3.00",
-            "now_on": "Hot Garbage"
+            "since": "23.00",
+            "now_on": "Free agent"
           }
         ],
-        "net": "3.00"
+        "net": "-17.00"
       },
       {
         "week": 11,
@@ -379,8 +410,8 @@
           {
             "name": "Kirk Cousins",
             "pos": "QB",
-            "since": "7.40",
-            "started": "7.40"
+            "since": "16.64",
+            "started": "16.64"
           }
         ],
         "dropped": [
@@ -391,7 +422,7 @@
             "now_on": "Free agent"
           }
         ],
-        "net": "7.40"
+        "net": "16.64"
       },
       {
         "week": 10,
@@ -400,7 +431,7 @@
           {
             "name": "Brenton Strange",
             "pos": "TE",
-            "since": "13.50",
+            "since": "24.30",
             "started": "8.90"
           }
         ],
@@ -412,7 +443,7 @@
             "now_on": "Free agent"
           }
         ],
-        "net": "13.50"
+        "net": "24.30"
       },
       {
         "week": 9,
@@ -421,16 +452,16 @@
           {
             "name": "Jake Bates",
             "pos": "K",
-            "since": "28.00",
-            "started": "28.00"
+            "since": "38.00",
+            "started": "38.00"
           }
         ],
         "dropped": [
           {
             "name": "Chris Boswell",
             "pos": "K",
-            "since": "18.00",
-            "now_on": "Free agent"
+            "since": "28.00",
+            "now_on": "We Suck"
           }
         ],
         "net": "10.00"
@@ -442,7 +473,7 @@
           {
             "name": "Commanders D/ST",
             "pos": "D/ST",
-            "since": "26.00",
+            "since": "46.00",
             "started": "23.00"
           }
         ],
@@ -450,11 +481,11 @@
           {
             "name": "Cowboys D/ST",
             "pos": "D/ST",
-            "since": "10.00",
+            "since": "13.00",
             "now_on": "Free agent"
           }
         ],
-        "net": "16.00"
+        "net": "33.00"
       },
       {
         "week": 8,
@@ -471,11 +502,11 @@
           {
             "name": "Cam Little",
             "pos": "K",
-            "since": "55.00",
+            "since": "70.00",
             "now_on": "Cooking Ws"
           }
         ],
-        "net": "-35.10"
+        "net": "-50.10"
       },
       {
         "week": 7,
@@ -484,7 +515,7 @@
           {
             "name": "Cowboys D/ST",
             "pos": "D/ST",
-            "since": "14.00",
+            "since": "17.00",
             "started": "4.00"
           }
         ],
@@ -492,11 +523,11 @@
           {
             "name": "Giants D/ST",
             "pos": "D/ST",
-            "since": "28.00",
-            "now_on": "Saquon Deez Nuts Some Moore"
+            "since": "34.00",
+            "now_on": "Free agent"
           }
         ],
-        "net": "-14.00"
+        "net": "-17.00"
       },
       {
         "week": 7,
@@ -505,7 +536,7 @@
           {
             "name": "Chris Boswell",
             "pos": "K",
-            "since": "37.00",
+            "since": "47.00",
             "started": "19.00"
           }
         ],
@@ -517,7 +548,7 @@
             "now_on": "Free agent"
           }
         ],
-        "net": "37.00"
+        "net": "47.00"
       },
       {
         "week": 6,
@@ -526,7 +557,7 @@
           {
             "name": "Tyler Shough",
             "pos": "QB",
-            "since": "84.74",
+            "since": "97.96",
             "started": "70.46"
           }
         ],
@@ -534,11 +565,11 @@
           {
             "name": "Khalil Shakir",
             "pos": "WR",
-            "since": "57.40",
-            "now_on": "Free agent"
+            "since": "63.70",
+            "now_on": "Hot Garbage"
           }
         ],
-        "net": "27.34"
+        "net": "34.26"
       },
       {
         "week": 6,
@@ -547,19 +578,19 @@
           {
             "name": "Giants D/ST",
             "pos": "D/ST",
-            "since": "29.00",
-            "started": "1.00"
+            "since": "35.00",
+            "started": "7.00"
           }
         ],
         "dropped": [
           {
             "name": "Commanders D/ST",
             "pos": "D/ST",
-            "since": "29.00",
-            "now_on": "Hot Garbage"
+            "since": "49.00",
+            "now_on": "Free agent"
           }
         ],
-        "net": "0.00"
+        "net": "-14.00"
       },
       {
         "week": 5,
@@ -568,7 +599,7 @@
           {
             "name": "Commanders D/ST",
             "pos": "D/ST",
-            "since": "32.00",
+            "since": "52.00",
             "started": "26.00"
           }
         ],
@@ -576,11 +607,11 @@
           {
             "name": "Giants D/ST",
             "pos": "D/ST",
-            "since": "33.00",
-            "now_on": "Saquon Deez Nuts Some Moore"
+            "since": "39.00",
+            "now_on": "Free agent"
           }
         ],
-        "net": "-1.00"
+        "net": "13.00"
       },
       {
         "week": 5,
@@ -589,7 +620,7 @@
           {
             "name": "Cam Little",
             "pos": "K",
-            "since": "73.00",
+            "since": "88.00",
             "started": "18.00"
           }
         ],
@@ -597,11 +628,11 @@
           {
             "name": "Harrison Butker",
             "pos": "K",
-            "since": "42.00",
+            "since": "45.00",
             "now_on": "Free agent"
           }
         ],
-        "net": "31.00"
+        "net": "43.00"
       },
       {
         "week": 3,
@@ -610,19 +641,19 @@
           {
             "name": "Giants D/ST",
             "pos": "D/ST",
-            "since": "58.00",
-            "started": "26.00"
+            "since": "64.00",
+            "started": "32.00"
           }
         ],
         "dropped": [
           {
             "name": "Chargers D/ST",
             "pos": "D/ST",
-            "since": "32.00",
+            "since": "33.00",
             "now_on": "Free agent"
           }
         ],
-        "net": "26.00"
+        "net": "31.00"
       },
       {
         "week": 2,
@@ -631,7 +662,7 @@
           {
             "name": "Chargers D/ST",
             "pos": "D/ST",
-            "since": "36.00",
+            "since": "37.00",
             "started": "4.00"
           }
         ],
@@ -640,10 +671,10 @@
             "name": "Lions D/ST",
             "pos": "D/ST",
             "since": "52.00",
-            "now_on": "Free agent"
+            "now_on": "Saquon Deez Nuts Some Moore"
           }
         ],
-        "net": "-16.00"
+        "net": "-15.00"
       }
     ],
     "trades": [],
@@ -653,9 +684,9 @@
         "overall": 8,
         "player": "Amon-Ra St. Brown",
         "pos": "WR",
-        "points": "198.10",
-        "rank": "WR4 → WR4",
-        "value": 0,
+        "points": "219.70",
+        "rank": "WR4 → WR3",
+        "value": 1,
         "kept": true
       },
       {
@@ -663,9 +694,9 @@
         "overall": 13,
         "player": "Saquon Barkley",
         "pos": "RB",
-        "points": "72.20",
-        "rank": "RB7 → RB30",
-        "value": -23,
+        "points": "72.90",
+        "rank": "RB7 → RB32",
+        "value": -25,
         "kept": true
       },
       {
@@ -673,9 +704,9 @@
         "overall": 28,
         "player": "Javonte Williams",
         "pos": "RB",
-        "points": "191.40",
-        "rank": "RB15 → RB6",
-        "value": 9,
+        "points": "224.70",
+        "rank": "RB15 → RB4",
+        "value": 11,
         "kept": true
       },
       {
@@ -683,9 +714,9 @@
         "overall": 33,
         "player": "Emeka Egbuka",
         "pos": "WR",
-        "points": "81.80",
-        "rank": "WR14 → WR37",
-        "value": -23,
+        "points": "102.20",
+        "rank": "WR14 → WR35",
+        "value": -21,
         "kept": true
       },
       {
@@ -693,9 +724,9 @@
         "overall": 48,
         "player": "DJ Moore",
         "pos": "WR",
-        "points": "102.00",
-        "rank": "WR23 → WR25",
-        "value": -2,
+        "points": "105.50",
+        "rank": "WR23 → WR32",
+        "value": -9,
         "kept": true
       },
       {
@@ -703,9 +734,9 @@
         "overall": 53,
         "player": "Rome Odunze",
         "pos": "WR",
-        "points": "97.30",
-        "rank": "WR26 → WR29",
-        "value": -3,
+        "points": "124.00",
+        "rank": "WR26 → WR22",
+        "value": 4,
         "kept": true
       },
       {
@@ -734,8 +765,8 @@
         "player": "Jordan Addison",
         "pos": "WR",
         "points": "53.90",
-        "rank": "WR37 → WR46",
-        "value": -9,
+        "rank": "WR37 → WR47",
+        "value": -10,
         "kept": true
       },
       {
@@ -743,9 +774,9 @@
         "overall": 93,
         "player": "Tony Pollard",
         "pos": "RB",
-        "points": "151.40",
-        "rank": "RB32 → RB16",
-        "value": 16,
+        "points": "165.60",
+        "rank": "RB32 → RB14",
+        "value": 18,
         "kept": true
       },
       {
@@ -753,7 +784,7 @@
         "overall": 108,
         "player": "T.J. Hockenson",
         "pos": "TE",
-        "points": "97.30",
+        "points": "115.60",
         "rank": "TE13 → TE8",
         "value": 5,
         "kept": true
@@ -763,9 +794,9 @@
         "overall": 113,
         "player": "Deebo Samuel Sr.",
         "pos": "WR",
-        "points": "94.00",
-        "rank": "WR49 → WR33",
-        "value": 16,
+        "points": "110.90",
+        "rank": "WR49 → WR29",
+        "value": 20,
         "kept": true
       },
       {
@@ -773,9 +804,9 @@
         "overall": 128,
         "player": "Khalil Shakir",
         "pos": "WR",
-        "points": "99.00",
-        "rank": "WR53 → WR28",
-        "value": 25,
+        "points": "105.30",
+        "rank": "WR53 → WR33",
+        "value": 20,
         "kept": false
       },
       {
@@ -783,9 +814,9 @@
         "overall": 133,
         "player": "Zach Charbonnet",
         "pos": "RB",
-        "points": "24.90",
-        "rank": "RB44 → RB44",
-        "value": 0,
+        "points": "34.90",
+        "rank": "RB44 → RB43",
+        "value": 1,
         "kept": true
       },
       {
@@ -793,7 +824,7 @@
         "overall": 148,
         "player": "Harrison Butker",
         "pos": "K",
-        "points": "76.00",
+        "points": "79.00",
         "rank": "K6 → K7",
         "value": -1,
         "kept": false
@@ -804,19 +835,55 @@
         "player": "Lions D/ST",
         "pos": "D/ST",
         "points": "57.00",
-        "rank": "D/ST9 → D/ST6",
-        "value": 3,
-        "kept": false
+        "rank": "D/ST9 → D/ST7",
+        "value": 2,
+        "kept": true
       }
     ],
     "injuries": [
       {
         "name": "Jordan Addison",
         "pos": "WR",
-        "status": "Doubtful",
-        "missed": 2,
+        "status": "Questionable",
+        "missed": 3,
         "storylines": [
-          "still_out"
+          "returning"
+        ]
+      },
+      {
+        "name": "Brenton Strange",
+        "pos": "TE",
+        "status": "Questionable",
+        "missed": 0,
+        "storylines": [
+          "newly_injured"
+        ]
+      },
+      {
+        "name": "Deebo Samuel Sr.",
+        "pos": "WR",
+        "status": "Questionable",
+        "missed": 0,
+        "storylines": [
+          "newly_injured"
+        ]
+      },
+      {
+        "name": "Saquon Barkley",
+        "pos": "RB",
+        "status": "Questionable",
+        "missed": 0,
+        "storylines": [
+          "newly_injured"
+        ]
+      },
+      {
+        "name": "Tyler Shough",
+        "pos": "QB",
+        "status": "Out",
+        "missed": 0,
+        "storylines": [
+          "newly_injured"
         ]
       }
     ]

@@ -1,0 +1,1006 @@
+{
+  "week": 12,
+  "year": 2026,
+  "complete": true,
+  "playoff_teams": 4,
+  "standings": [
+    {
+      "rank": 1,
+      "manager": "Noah Laing",
+      "team": "Boots with the Ferg",
+      "division": "Whites",
+      "division_leader": true,
+      "record": "9-3",
+      "pf": "1752.16",
+      "pa": "1454.44",
+      "streak": "W3",
+      "form": [
+        "W",
+        "L",
+        "W",
+        "W",
+        "W"
+      ],
+      "in_playoffs": true,
+      "power_rank": 1,
+      "power_change": 0
+    },
+    {
+      "rank": 2,
+      "manager": "Jonathan Cooper",
+      "team": "Harrison is  gay",
+      "division": "Blacks",
+      "division_leader": true,
+      "record": "7-5",
+      "pf": "1367.66",
+      "pa": "1347.40",
+      "streak": "L3",
+      "form": [
+        "W",
+        "W",
+        "L",
+        "L",
+        "L"
+      ],
+      "in_playoffs": true,
+      "power_rank": 2,
+      "power_change": 0
+    },
+    {
+      "rank": 3,
+      "manager": "Andrew Hobby",
+      "team": "We Suck",
+      "division": "Whites",
+      "division_leader": false,
+      "record": "7-5",
+      "pf": "1490.36",
+      "pa": "1489.52",
+      "streak": "L1",
+      "form": [
+        "L",
+        "W",
+        "W",
+        "W",
+        "L"
+      ],
+      "in_playoffs": true,
+      "power_rank": 5,
+      "power_change": -1
+    },
+    {
+      "rank": 4,
+      "manager": "Hayden McMurrey",
+      "team": "Cooking Ws",
+      "division": "Whites",
+      "division_leader": false,
+      "record": "7-5",
+      "pf": "1472.94",
+      "pa": "1383.42",
+      "streak": "L1",
+      "form": [
+        "W",
+        "L",
+        "L",
+        "W",
+        "L"
+      ],
+      "in_playoffs": true,
+      "power_rank": 3,
+      "power_change": 0
+    },
+    {
+      "rank": 5,
+      "manager": "Luke Sullivan",
+      "team": "Holly Loves Nijigbas",
+      "division": "Blacks",
+      "division_leader": false,
+      "record": "6-6",
+      "pf": "1372.26",
+      "pa": "1381.66",
+      "streak": "W1",
+      "form": [
+        "L",
+        "L",
+        "W",
+        "L",
+        "W"
+      ],
+      "in_playoffs": false,
+      "power_rank": 6,
+      "power_change": 1
+    },
+    {
+      "rank": 6,
+      "manager": "Kevin Mangus",
+      "team": "Good Good",
+      "division": "Blacks",
+      "division_leader": false,
+      "record": "6-6",
+      "pf": "1338.82",
+      "pa": "1348.14",
+      "streak": "W3",
+      "form": [
+        "L",
+        "L",
+        "W",
+        "W",
+        "W"
+      ],
+      "in_playoffs": false,
+      "power_rank": 4,
+      "power_change": 1
+    },
+    {
+      "rank": 7,
+      "manager": "Ben Fuller",
+      "team": "Luke loves monangais",
+      "division": "Blacks",
+      "division_leader": false,
+      "record": "5-7",
+      "pf": "1384.34",
+      "pa": "1415.48",
+      "streak": "W1",
+      "form": [
+        "L",
+        "W",
+        "W",
+        "L",
+        "W"
+      ],
+      "in_playoffs": false,
+      "power_rank": 8,
+      "power_change": 1
+    },
+    {
+      "rank": 8,
+      "manager": "Jimmy Miller",
+      "team": "Saquon Deez Nuts Some Moore",
+      "division": "Blacks",
+      "division_leader": false,
+      "record": "5-7",
+      "pf": "1323.52",
+      "pa": "1452.64",
+      "streak": "L1",
+      "form": [
+        "W",
+        "W",
+        "L",
+        "W",
+        "L"
+      ],
+      "in_playoffs": false,
+      "power_rank": 7,
+      "power_change": -1
+    },
+    {
+      "rank": 9,
+      "manager": "Harrison Gross",
+      "team": "Island of Injured Toys",
+      "division": "Whites",
+      "division_leader": false,
+      "record": "4-8",
+      "pf": "1431.56",
+      "pa": "1510.14",
+      "streak": "L3",
+      "form": [
+        "L",
+        "W",
+        "L",
+        "L",
+        "L"
+      ],
+      "in_playoffs": false,
+      "power_rank": 9,
+      "power_change": -1
+    },
+    {
+      "rank": 10,
+      "manager": "Michael Luisi",
+      "team": "Hot Garbage",
+      "division": "Whites",
+      "division_leader": false,
+      "record": "4-8",
+      "pf": "1356.46",
+      "pa": "1507.24",
+      "streak": "W1",
+      "form": [
+        "W",
+        "L",
+        "L",
+        "L",
+        "W"
+      ],
+      "in_playoffs": false,
+      "power_rank": 10,
+      "power_change": 0
+    }
+  ],
+  "matchups": [
+    {
+      "home": {
+        "manager": "Harrison Gross",
+        "team": "Island of Injured Toys",
+        "score": "109.16",
+        "projected": "88.46",
+        "record": "4-8"
+      },
+      "away": {
+        "manager": "Luke Sullivan",
+        "team": "Holly Loves Nijigbas",
+        "score": "126.20",
+        "projected": "104.39",
+        "record": "6-6"
+      },
+      "winner": "away",
+      "margin": "17.04",
+      "tags": []
+    },
+    {
+      "home": {
+        "manager": "Andrew Hobby",
+        "team": "We Suck",
+        "score": "146.04",
+        "projected": "126.35",
+        "record": "7-5"
+      },
+      "away": {
+        "manager": "Noah Laing",
+        "team": "Boots with the Ferg",
+        "score": "191.40",
+        "projected": "131.38",
+        "record": "9-3"
+      },
+      "winner": "away",
+      "margin": "45.36",
+      "tags": [
+        "High score"
+      ]
+    },
+    {
+      "home": {
+        "manager": "Ben Fuller",
+        "team": "Luke loves monangais",
+        "score": "118.64",
+        "projected": "112.43",
+        "record": "5-7"
+      },
+      "away": {
+        "manager": "Jimmy Miller",
+        "team": "Saquon Deez Nuts Some Moore",
+        "score": "116.84",
+        "projected": "119.43",
+        "record": "5-7"
+      },
+      "winner": "home",
+      "margin": "1.80",
+      "tags": [
+        "Nail-biter"
+      ]
+    },
+    {
+      "home": {
+        "manager": "Michael Luisi",
+        "team": "Hot Garbage",
+        "score": "152.42",
+        "projected": "125.49",
+        "record": "4-8"
+      },
+      "away": {
+        "manager": "Hayden McMurrey",
+        "team": "Cooking Ws",
+        "score": "121.64",
+        "projected": "129.68",
+        "record": "7-5"
+      },
+      "winner": "home",
+      "margin": "30.78",
+      "tags": []
+    },
+    {
+      "home": {
+        "manager": "Kevin Mangus",
+        "team": "Good Good",
+        "score": "109.70",
+        "projected": "112.49",
+        "record": "6-6"
+      },
+      "away": {
+        "manager": "Jonathan Cooper",
+        "team": "Harrison is  gay",
+        "score": "46.20",
+        "projected": "114.97",
+        "record": "7-5"
+      },
+      "winner": "home",
+      "margin": "63.50",
+      "tags": [
+        "Low score",
+        "Blowout"
+      ]
+    }
+  ],
+  "awards": [
+    {
+      "icon": "🔥",
+      "label": "Top Score",
+      "manager": "Noah Laing",
+      "stat": "191.40",
+      "unit": "pts",
+      "detail": "vs Andrew Hobby",
+      "team": "Boots with the Ferg"
+    },
+    {
+      "icon": "🪑",
+      "label": "Bench Blunder",
+      "manager": "Jimmy Miller",
+      "stat": "46.88",
+      "unit": "pts left on bench",
+      "detail": "Optimal lineup: 163.72 — would have beaten Ben Fuller",
+      "team": "Saquon Deez Nuts Some Moore"
+    },
+    {
+      "icon": "🍀",
+      "label": "Luckiest Win",
+      "manager": "Kevin Mangus",
+      "stat": "109.70",
+      "unit": "pts",
+      "detail": "Below the league median (120.14) and still beat Jonathan Cooper",
+      "team": "Good Good"
+    },
+    {
+      "icon": "💔",
+      "label": "Toughest Loss",
+      "manager": "Andrew Hobby",
+      "stat": "146.04",
+      "unit": "pts",
+      "detail": "Highest losing score — fell to Noah Laing",
+      "team": "We Suck"
+    },
+    {
+      "icon": "⭐",
+      "label": "Player of the Week",
+      "manager": "Noah Laing",
+      "stat": "48.20",
+      "unit": "pts",
+      "detail": "Jahmyr Gibbs (RB), projected 26.18",
+      "team": "Boots with the Ferg"
+    }
+  ],
+  "top_by_position": [
+    {
+      "position": "QB",
+      "players": [
+        {
+          "name": "Dak Prescott",
+          "position": "QB",
+          "points": "25.54",
+          "manager": "Andrew Hobby",
+          "team": "We Suck",
+          "started": true
+        },
+        {
+          "name": "Caleb Williams",
+          "position": "QB",
+          "points": "25.30",
+          "manager": "Luke Sullivan",
+          "team": "Holly Loves Nijigbas",
+          "started": true
+        },
+        {
+          "name": "C.J. Stroud",
+          "position": "QB",
+          "points": "24.54",
+          "manager": "Hayden McMurrey",
+          "team": "Cooking Ws",
+          "started": false
+        }
+      ]
+    },
+    {
+      "position": "RB",
+      "players": [
+        {
+          "name": "Jahmyr Gibbs",
+          "position": "RB",
+          "points": "48.20",
+          "manager": "Noah Laing",
+          "team": "Boots with the Ferg",
+          "started": true
+        },
+        {
+          "name": "Chuba Hubbard",
+          "position": "RB",
+          "points": "44.00",
+          "manager": "Noah Laing",
+          "team": "Boots with the Ferg",
+          "started": true
+        },
+        {
+          "name": "Rhamondre Stevenson",
+          "position": "RB",
+          "points": "42.00",
+          "manager": "Kevin Mangus",
+          "team": "Good Good",
+          "started": false
+        }
+      ]
+    },
+    {
+      "position": "WR",
+      "players": [
+        {
+          "name": "DeVonta Smith",
+          "position": "WR",
+          "points": "43.00",
+          "manager": "Michael Luisi",
+          "team": "Hot Garbage",
+          "started": true
+        },
+        {
+          "name": "Jalen Coker",
+          "position": "WR",
+          "points": "28.20",
+          "manager": "Andrew Hobby",
+          "team": "We Suck",
+          "started": false
+        },
+        {
+          "name": "Jaxon Smith-Njigba",
+          "position": "WR",
+          "points": "26.80",
+          "manager": "Luke Sullivan",
+          "team": "Holly Loves Nijigbas",
+          "started": true
+        }
+      ]
+    },
+    {
+      "position": "TE",
+      "players": [
+        {
+          "name": "Trey McBride",
+          "position": "TE",
+          "points": "18.70",
+          "manager": "Noah Laing",
+          "team": "Boots with the Ferg",
+          "started": true
+        },
+        {
+          "name": "T.J. Hockenson",
+          "position": "TE",
+          "points": "18.30",
+          "manager": "Jimmy Miller",
+          "team": "Saquon Deez Nuts Some Moore",
+          "started": true
+        },
+        {
+          "name": "Sam LaPorta",
+          "position": "TE",
+          "points": "14.40",
+          "manager": "Andrew Hobby",
+          "team": "We Suck",
+          "started": false
+        }
+      ]
+    }
+  ],
+  "moves": [
+    {
+      "kind": "Waiver",
+      "manager": "Michael Luisi",
+      "lines": [
+        {
+          "dir": "add",
+          "name": "Packers D/ST",
+          "pos": "D/ST",
+          "nfl": "GB"
+        },
+        {
+          "dir": "drop",
+          "name": "Eagles D/ST",
+          "pos": "D/ST",
+          "nfl": "PHI"
+        }
+      ],
+      "date": "Thu 12/3",
+      "team": "Hot Garbage"
+    },
+    {
+      "kind": "Free agent",
+      "manager": "Jimmy Miller",
+      "lines": [
+        {
+          "dir": "add",
+          "name": "Lions D/ST",
+          "pos": "D/ST",
+          "nfl": "DET"
+        },
+        {
+          "dir": "drop",
+          "name": "Giants D/ST",
+          "pos": "D/ST",
+          "nfl": "NYG"
+        }
+      ],
+      "date": "Thu 12/3",
+      "team": "Saquon Deez Nuts Some Moore"
+    },
+    {
+      "kind": "Free agent",
+      "manager": "Andrew Hobby",
+      "lines": [
+        {
+          "dir": "add",
+          "name": "RJ Harvey",
+          "pos": "RB",
+          "nfl": "DEN"
+        },
+        {
+          "dir": "drop",
+          "name": "Baker Mayfield",
+          "pos": "QB",
+          "nfl": "TB"
+        }
+      ],
+      "date": "Wed 12/2",
+      "team": "We Suck"
+    },
+    {
+      "kind": "Free agent",
+      "manager": "Andrew Hobby",
+      "lines": [
+        {
+          "dir": "add",
+          "name": "Chris Boswell",
+          "pos": "K",
+          "nfl": "PIT"
+        },
+        {
+          "dir": "drop",
+          "name": "Jason Sanders",
+          "pos": "K",
+          "nfl": "NYJ"
+        }
+      ],
+      "date": "Wed 12/2",
+      "team": "We Suck"
+    },
+    {
+      "kind": "Free agent",
+      "manager": "Michael Luisi",
+      "lines": [
+        {
+          "dir": "add",
+          "name": "Eagles D/ST",
+          "pos": "D/ST",
+          "nfl": "PHI"
+        },
+        {
+          "dir": "drop",
+          "name": "Commanders D/ST",
+          "pos": "D/ST",
+          "nfl": "WSH"
+        }
+      ],
+      "date": "Wed 12/2",
+      "team": "Hot Garbage"
+    },
+    {
+      "kind": "Waiver",
+      "manager": "Michael Luisi",
+      "lines": [
+        {
+          "dir": "add",
+          "name": "Marvin Harrison Jr.",
+          "pos": "WR",
+          "nfl": "HOU"
+        },
+        {
+          "dir": "drop",
+          "name": "Ryan Flournoy",
+          "pos": "WR",
+          "nfl": "DAL"
+        }
+      ],
+      "date": "Wed 12/2",
+      "team": "Hot Garbage"
+    },
+    {
+      "kind": "Waiver",
+      "manager": "Noah Laing",
+      "lines": [
+        {
+          "dir": "add",
+          "name": "Drew Stevens",
+          "pos": "K",
+          "nfl": "WSH"
+        },
+        {
+          "dir": "drop",
+          "name": "Tre Tucker",
+          "pos": "WR",
+          "nfl": "LV"
+        }
+      ],
+      "date": "Wed 12/2",
+      "team": "Boots with the Ferg"
+    },
+    {
+      "kind": "Waiver",
+      "manager": "Michael Luisi",
+      "lines": [
+        {
+          "dir": "add",
+          "name": "Makai Lemon",
+          "pos": "WR",
+          "nfl": "PHI"
+        },
+        {
+          "dir": "drop",
+          "name": "Keenan Allen",
+          "pos": "WR",
+          "nfl": "SF"
+        }
+      ],
+      "date": "Wed 12/2",
+      "team": "Hot Garbage"
+    },
+    {
+      "kind": "Waiver",
+      "manager": "Noah Laing",
+      "lines": [
+        {
+          "dir": "add",
+          "name": "Bills D/ST",
+          "pos": "D/ST",
+          "nfl": "BUF"
+        },
+        {
+          "dir": "drop",
+          "name": "Packers D/ST",
+          "pos": "D/ST",
+          "nfl": "GB"
+        }
+      ],
+      "date": "Wed 12/2",
+      "team": "Boots with the Ferg"
+    },
+    {
+      "kind": "Waiver",
+      "manager": "Michael Luisi",
+      "lines": [
+        {
+          "dir": "add",
+          "name": "Khalil Shakir",
+          "pos": "WR",
+          "nfl": "BUF"
+        },
+        {
+          "dir": "drop",
+          "name": "Caleb Douglas",
+          "pos": "WR",
+          "nfl": "MIA"
+        }
+      ],
+      "date": "Wed 12/2",
+      "team": "Hot Garbage"
+    },
+    {
+      "kind": "Waiver",
+      "manager": "Noah Laing",
+      "lines": [
+        {
+          "dir": "add",
+          "name": "Jordan Love",
+          "pos": "QB",
+          "nfl": "GB"
+        },
+        {
+          "dir": "drop",
+          "name": "Deshaun Watson",
+          "pos": "QB",
+          "nfl": "CLE"
+        }
+      ],
+      "date": "Wed 12/2",
+      "team": "Boots with the Ferg"
+    },
+    {
+      "kind": "Waiver",
+      "manager": "Michael Luisi",
+      "lines": [
+        {
+          "dir": "add",
+          "name": "Josh Cameron",
+          "pos": "WR",
+          "nfl": "JAX"
+        },
+        {
+          "dir": "drop",
+          "name": "Antonio Williams",
+          "pos": "WR",
+          "nfl": "WSH"
+        }
+      ],
+      "date": "Wed 12/2",
+      "team": "Hot Garbage"
+    }
+  ],
+  "season_stats": {
+    "through_week": 12,
+    "leaders": [
+      {
+        "icon": "🔥",
+        "label": "Most Points",
+        "manager": "Noah Laing",
+        "stat": "1752.16",
+        "detail": "146.01 per game",
+        "team": "Boots with the Ferg"
+      },
+      {
+        "icon": "🧱",
+        "label": "Toughest Schedule",
+        "manager": "Harrison Gross",
+        "stat": "1510.14",
+        "detail": "most points scored against",
+        "team": "Island of Injured Toys"
+      },
+      {
+        "icon": "🔄",
+        "label": "Most Waiver Moves",
+        "manager": "Michael Luisi",
+        "stat": "79",
+        "detail": "adds this season",
+        "team": "Hot Garbage"
+      },
+      {
+        "icon": "🎯",
+        "label": "Best Lineup Setter",
+        "manager": "Ben Fuller",
+        "stat": "88.0%",
+        "detail": "of possible points started",
+        "team": "Luke loves monangais"
+      },
+      {
+        "icon": "🪑",
+        "label": "Most Left on Bench",
+        "manager": "Andrew Hobby",
+        "stat": "278.08",
+        "detail": "points on the bench",
+        "team": "We Suck"
+      },
+      {
+        "icon": "🍀",
+        "label": "Luckiest Record",
+        "manager": "Kevin Mangus",
+        "stat": "+1.33",
+        "detail": "wins above expected · all-play 42-66",
+        "team": "Good Good"
+      }
+    ],
+    "table": [
+      {
+        "manager": "Noah Laing",
+        "pf": "1752.16",
+        "pa": "1454.44",
+        "avg": "146.01",
+        "high": "193.86",
+        "low": "95.86",
+        "moves": 18,
+        "trades": 1,
+        "bench": "241.36",
+        "efficiency": 87.9,
+        "all_play": "89-19",
+        "luck": -0.89,
+        "team": "Boots with the Ferg"
+      },
+      {
+        "manager": "Andrew Hobby",
+        "pf": "1490.36",
+        "pa": "1489.52",
+        "avg": "124.20",
+        "high": "167.56",
+        "low": "91.48",
+        "moves": 24,
+        "trades": 0,
+        "bench": "278.08",
+        "efficiency": 84.3,
+        "all_play": "63-45",
+        "luck": 0.0,
+        "team": "We Suck"
+      },
+      {
+        "manager": "Hayden McMurrey",
+        "pf": "1472.94",
+        "pa": "1383.42",
+        "avg": "122.75",
+        "high": "174.00",
+        "low": "90.34",
+        "moves": 17,
+        "trades": 0,
+        "bench": "214.90",
+        "efficiency": 87.3,
+        "all_play": "59-49",
+        "luck": 0.44,
+        "team": "Cooking Ws"
+      },
+      {
+        "manager": "Harrison Gross",
+        "pf": "1431.56",
+        "pa": "1510.14",
+        "avg": "119.30",
+        "high": "178.76",
+        "low": "75.86",
+        "moves": 11,
+        "trades": 1,
+        "bench": "243.70",
+        "efficiency": 85.5,
+        "all_play": "48-60",
+        "luck": -1.33,
+        "team": "Island of Injured Toys"
+      },
+      {
+        "manager": "Ben Fuller",
+        "pf": "1384.34",
+        "pa": "1415.48",
+        "avg": "115.36",
+        "high": "156.52",
+        "low": "89.08",
+        "moves": 14,
+        "trades": 0,
+        "bench": "188.80",
+        "efficiency": 88.0,
+        "all_play": "51-57",
+        "luck": -0.67,
+        "team": "Luke loves monangais"
+      },
+      {
+        "manager": "Luke Sullivan",
+        "pf": "1372.26",
+        "pa": "1381.66",
+        "avg": "114.36",
+        "high": "155.50",
+        "low": "85.46",
+        "moves": 6,
+        "trades": 0,
+        "bench": "196.38",
+        "efficiency": 87.5,
+        "all_play": "46-62",
+        "luck": 0.89,
+        "team": "Holly Loves Nijigbas"
+      },
+      {
+        "manager": "Jonathan Cooper",
+        "pf": "1367.66",
+        "pa": "1347.40",
+        "avg": "113.97",
+        "high": "174.06",
+        "low": "46.20",
+        "moves": 5,
+        "trades": 0,
+        "bench": "232.84",
+        "efficiency": 85.5,
+        "all_play": "54-54",
+        "luck": 1.0,
+        "team": "Harrison is  gay"
+      },
+      {
+        "manager": "Michael Luisi",
+        "pf": "1356.46",
+        "pa": "1507.24",
+        "avg": "113.04",
+        "high": "152.42",
+        "low": "75.88",
+        "moves": 79,
+        "trades": 0,
+        "bench": "192.30",
+        "efficiency": 87.6,
+        "all_play": "48-60",
+        "luck": -1.33,
+        "team": "Hot Garbage"
+      },
+      {
+        "manager": "Kevin Mangus",
+        "pf": "1338.82",
+        "pa": "1348.14",
+        "avg": "111.57",
+        "high": "161.46",
+        "low": "81.48",
+        "moves": 3,
+        "trades": 0,
+        "bench": "233.78",
+        "efficiency": 85.1,
+        "all_play": "42-66",
+        "luck": 1.33,
+        "team": "Good Good"
+      },
+      {
+        "manager": "Jimmy Miller",
+        "pf": "1323.52",
+        "pa": "1452.64",
+        "avg": "110.29",
+        "high": "143.92",
+        "low": "72.50",
+        "moves": 16,
+        "trades": 0,
+        "bench": "233.96",
+        "efficiency": 85.0,
+        "all_play": "40-68",
+        "luck": 0.56,
+        "team": "Saquon Deez Nuts Some Moore"
+      }
+    ]
+  },
+  "next_week": [
+    {
+      "home": {
+        "manager": "Andrew Hobby",
+        "team": "We Suck",
+        "record": "7-5"
+      },
+      "away": {
+        "manager": "Jimmy Miller",
+        "team": "Saquon Deez Nuts Some Moore",
+        "record": "5-7"
+      },
+      "series": "Jimmy Miller leads 4-3",
+      "meetings": 7
+    },
+    {
+      "home": {
+        "manager": "Harrison Gross",
+        "team": "Island of Injured Toys",
+        "record": "4-8"
+      },
+      "away": {
+        "manager": "Michael Luisi",
+        "team": "Hot Garbage",
+        "record": "4-8"
+      },
+      "series": "Harrison Gross leads 13-6",
+      "meetings": 19
+    },
+    {
+      "home": {
+        "manager": "Jonathan Cooper",
+        "team": "Harrison is  gay",
+        "record": "7-5"
+      },
+      "away": {
+        "manager": "Luke Sullivan",
+        "team": "Holly Loves Nijigbas",
+        "record": "6-6"
+      },
+      "series": "Jonathan Cooper leads 13-8",
+      "meetings": 21
+    },
+    {
+      "home": {
+        "manager": "Noah Laing",
+        "team": "Boots with the Ferg",
+        "record": "9-3"
+      },
+      "away": {
+        "manager": "Hayden McMurrey",
+        "team": "Cooking Ws",
+        "record": "7-5"
+      },
+      "series": "Hayden McMurrey leads 11-10",
+      "meetings": 21
+    },
+    {
+      "home": {
+        "manager": "Kevin Mangus",
+        "team": "Good Good",
+        "record": "6-6"
+      },
+      "away": {
+        "manager": "Ben Fuller",
+        "team": "Luke loves monangais",
+        "record": "5-7"
+      },
+      "series": "Ben Fuller leads 9-7",
+      "meetings": 16
+    }
+  ]
+}
