@@ -10,17 +10,17 @@
   "runner_ups": [],
   "playoff_appearances": 3,
   "career": {
-    "record": "57-58",
-    "win_pct": 49.6,
+    "record": "58-58",
+    "win_pct": 50.0,
     "playoff_record": "0-3",
-    "ppg": "117.12"
+    "ppg": "116.94"
   },
   "seasons": [
     {
       "year": 2026,
-      "record": "6-6",
-      "pf": "1338.82",
-      "ppg": "111.57",
+      "record": "7-6",
+      "pf": "1434.66",
+      "ppg": "110.36",
       "finish": "In progress"
     },
     {
@@ -93,6 +93,15 @@
       "current": true
     },
     {
+      "opponent": "Ben Fuller",
+      "record": "8-9",
+      "win_pct": 47.1,
+      "meetings": 17,
+      "playoff_meetings": 0,
+      "last": "2026 wk 13: 95.84–88.14 W",
+      "current": true
+    },
+    {
       "opponent": "Jonathan Cooper",
       "record": "13-4",
       "win_pct": 76.5,
@@ -108,15 +117,6 @@
       "meetings": 16,
       "playoff_meetings": 0,
       "last": "2026 wk 11: 97.00–88.70 W",
-      "current": true
-    },
-    {
-      "opponent": "Ben Fuller",
-      "record": "7-9",
-      "win_pct": 43.8,
-      "meetings": 16,
-      "playoff_meetings": 0,
-      "last": "2026 wk 5: 104.12–92.38 W",
       "current": true
     },
     {
@@ -219,14 +219,14 @@
   },
   "season": {
     "year": 2026,
-    "through_week": 12,
+    "through_week": 13,
     "division": "Blacks",
-    "record": "6-6",
-    "rank": 6,
-    "power_rank": 4,
+    "record": "7-6",
+    "rank": 5,
+    "power_rank": 3,
     "power_change": 1,
-    "playoff_pct": 29.1,
-    "pf": "1338.82",
+    "playoff_pct": 44.3,
+    "pf": "1434.66",
     "weeks": [
       {
         "week": 1,
@@ -347,14 +347,24 @@
         "projected": "112.49",
         "bench": "39.64",
         "bar": 55
+      },
+      {
+        "week": 13,
+        "result": "W",
+        "score": "95.84",
+        "opp": "Ben Fuller",
+        "opp_score": "88.14",
+        "projected": "96.17",
+        "bench": "18.80",
+        "bar": 48
       }
     ],
     "luck": {
-      "all_play_record": "42-66",
-      "expected_wins": 4.67,
-      "luck": 1.33,
-      "points_against_vs_league_avg": -80.87,
-      "wins_below_median": 3,
+      "all_play_record": "44-73",
+      "expected_wins": 4.89,
+      "luck": 2.11,
+      "points_against_vs_league_avg": -101.93,
+      "wins_below_median": 4,
       "losses_above_median": 2
     },
     "moves": [
@@ -365,7 +375,7 @@
           {
             "name": "Devin Singletary",
             "pos": "RB",
-            "since": "5.20",
+            "since": "16.40",
             "started": "0.00"
           }
         ],
@@ -373,11 +383,11 @@
           {
             "name": "Eagles D/ST",
             "pos": "D/ST",
-            "since": "15.00",
+            "since": "23.00",
             "now_on": "Free agent"
           }
         ],
-        "net": "-9.80"
+        "net": "-6.60"
       },
       {
         "week": 8,
@@ -386,19 +396,19 @@
           {
             "name": "Chad Ryland",
             "pos": "K",
-            "since": "27.00",
-            "started": "27.00"
+            "since": "43.00",
+            "started": "43.00"
           }
         ],
         "dropped": [
           {
             "name": "Dominic Zvada",
             "pos": "K",
-            "since": "44.00",
+            "since": "49.00",
             "now_on": "Luke loves monangais"
           }
         ],
-        "net": "-17.00"
+        "net": "-6.00"
       },
       {
         "week": 6,
@@ -407,7 +417,7 @@
           {
             "name": "Dominic Zvada",
             "pos": "K",
-            "since": "53.00",
+            "since": "58.00",
             "started": "9.00"
           }
         ],
@@ -419,7 +429,7 @@
             "now_on": "Free agent"
           }
         ],
-        "net": "53.00"
+        "net": "58.00"
       }
     ],
     "trades": [],
@@ -429,9 +439,9 @@
         "overall": 7,
         "player": "Christian McCaffrey",
         "pos": "RB",
-        "points": "246.30",
-        "rank": "RB4 → RB3",
-        "value": 1,
+        "points": "271.10",
+        "rank": "RB4 → RB2",
+        "value": 2,
         "kept": true
       },
       {
@@ -449,7 +459,7 @@
         "overall": 27,
         "player": "Nico Collins",
         "pos": "WR",
-        "points": "147.00",
+        "points": "151.50",
         "rank": "WR11 → WR19",
         "value": -8,
         "kept": true
@@ -460,8 +470,8 @@
         "player": "Zay Flowers",
         "pos": "WR",
         "points": "177.30",
-        "rank": "WR15 → WR10",
-        "value": 5,
+        "rank": "WR15 → WR13",
+        "value": 2,
         "kept": true
       },
       {
@@ -479,9 +489,9 @@
         "overall": 54,
         "player": "Jameson Williams",
         "pos": "WR",
-        "points": "148.00",
-        "rank": "WR27 → WR16",
-        "value": 11,
+        "points": "151.40",
+        "rank": "WR27 → WR20",
+        "value": 7,
         "kept": true
       },
       {
@@ -489,9 +499,9 @@
         "overall": 67,
         "player": "Rhamondre Stevenson",
         "pos": "RB",
-        "points": "157.20",
-        "rank": "RB26 → RB16",
-        "value": 10,
+        "points": "172.80",
+        "rank": "RB26 → RB15",
+        "value": 11,
         "kept": true
       },
       {
@@ -499,9 +509,9 @@
         "overall": 74,
         "player": "DK Metcalf",
         "pos": "WR",
-        "points": "107.10",
-        "rank": "WR32 → WR30",
-        "value": 2,
+        "points": "117.00",
+        "rank": "WR32 → WR32",
+        "value": 0,
         "kept": true
       },
       {
@@ -509,7 +519,7 @@
         "overall": 87,
         "player": "Matthew Stafford",
         "pos": "QB",
-        "points": "166.22",
+        "points": "176.46",
         "rank": "QB11 → QB8",
         "value": 3,
         "kept": true
@@ -519,9 +529,9 @@
         "overall": 94,
         "player": "Jakobi Meyers",
         "pos": "WR",
-        "points": "106.50",
-        "rank": "WR40 → WR31",
-        "value": 9,
+        "points": "123.80",
+        "rank": "WR40 → WR29",
+        "value": 11,
         "kept": true
       },
       {
@@ -529,7 +539,7 @@
         "overall": 107,
         "player": "Aaron Jones Sr.",
         "pos": "RB",
-        "points": "120.70",
+        "points": "137.50",
         "rank": "RB35 → RB20",
         "value": 15,
         "kept": true
@@ -549,9 +559,9 @@
         "overall": 127,
         "player": "Rams D/ST",
         "pos": "D/ST",
-        "points": "76.00",
-        "rank": "D/ST2 → D/ST3",
-        "value": -1,
+        "points": "80.00",
+        "rank": "D/ST2 → D/ST4",
+        "value": -2,
         "kept": true
       },
       {
@@ -569,7 +579,7 @@
         "overall": 147,
         "player": "Sam Darnold",
         "pos": "QB",
-        "points": "107.36",
+        "points": "113.64",
         "rank": "QB16 → QB13",
         "value": 3,
         "kept": true
@@ -579,7 +589,7 @@
         "overall": 154,
         "player": "Eagles D/ST",
         "pos": "D/ST",
-        "points": "35.00",
+        "points": "43.00",
         "rank": "D/ST10 → D/ST10",
         "value": 0,
         "kept": false
@@ -590,17 +600,10 @@
         "name": "Colston Loveland",
         "pos": "TE",
         "status": "Out",
-        "missed": 0,
+        "missed": 1,
         "storylines": [
-          "newly_injured"
+          "still_out"
         ]
-      },
-      {
-        "name": "Jakobi Meyers",
-        "pos": "WR",
-        "status": "Questionable",
-        "missed": 0,
-        "storylines": []
       }
     ]
   }
