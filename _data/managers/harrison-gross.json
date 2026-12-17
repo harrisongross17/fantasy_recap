@@ -16,17 +16,17 @@
   ],
   "playoff_appearances": 6,
   "career": {
-    "record": "98-88",
-    "win_pct": 52.7,
+    "record": "99-88",
+    "win_pct": 52.9,
     "playoff_record": "6-4",
-    "ppg": "111.91"
+    "ppg": "112.09"
   },
   "seasons": [
     {
       "year": 2026,
-      "record": "5-8",
-      "pf": "1586.06",
-      "ppg": "122.00",
+      "record": "6-8",
+      "pf": "1731.14",
+      "ppg": "123.65",
       "finish": "In progress"
     },
     {
@@ -126,11 +126,11 @@
     },
     {
       "opponent": "Ben Fuller",
-      "record": "15-10",
-      "win_pct": 60.0,
-      "meetings": 25,
+      "record": "16-10",
+      "win_pct": 61.5,
+      "meetings": 26,
       "playoff_meetings": 0,
-      "last": "2026 wk 3: 143.64–89.08 W",
+      "last": "2026 wk 14: 145.08–85.38 W",
       "current": true
     },
     {
@@ -296,14 +296,14 @@
   },
   "season": {
     "year": 2026,
-    "through_week": 13,
+    "through_week": 14,
     "division": "Whites",
-    "record": "5-8",
-    "rank": 8,
+    "record": "6-8",
+    "rank": 7,
     "power_rank": 8,
-    "power_change": 1,
-    "playoff_pct": 2.3,
-    "pf": "1586.06",
+    "power_change": 0,
+    "playoff_pct": 0.0,
+    "pf": "1731.14",
     "weeks": [
       {
         "week": 1,
@@ -434,13 +434,23 @@
         "projected": "119.39",
         "bench": "16.90",
         "bar": 77
+      },
+      {
+        "week": 14,
+        "result": "W",
+        "score": "145.08",
+        "opp": "Ben Fuller",
+        "opp_score": "85.38",
+        "projected": "129.68",
+        "bench": "3.50",
+        "bar": 73
       }
     ],
     "luck": {
-      "all_play_record": "57-60",
-      "expected_wins": 6.33,
-      "luck": -1.33,
-      "points_against_vs_league_avg": 74.15,
+      "all_play_record": "64-62",
+      "expected_wins": 7.11,
+      "luck": -1.11,
+      "points_against_vs_league_avg": 37.76,
       "wins_below_median": 0,
       "losses_above_median": 1
     },
@@ -460,11 +470,11 @@
           {
             "name": "Matt Gay",
             "pos": "K",
-            "since": "44.00",
+            "since": "57.00",
             "now_on": "Free agent"
           }
         ],
-        "net": "-20.60"
+        "net": "-33.60"
       },
       {
         "week": 7,
@@ -494,7 +504,7 @@
           {
             "name": "Titans D/ST",
             "pos": "D/ST",
-            "since": "-10.00",
+            "since": "-11.00",
             "started": "-10.00"
           }
         ],
@@ -502,11 +512,11 @@
           {
             "name": "Jacoby Brissett",
             "pos": "QB",
-            "since": "59.92",
+            "since": "81.44",
             "now_on": "Free agent"
           }
         ],
-        "net": "-69.92"
+        "net": "-92.44"
       },
       {
         "week": 6,
@@ -523,11 +533,11 @@
           {
             "name": "Jordan Mason",
             "pos": "RB",
-            "since": "50.60",
+            "since": "61.60",
             "now_on": "Harrison is  gay"
           }
         ],
-        "net": "-20.40"
+        "net": "-31.40"
       },
       {
         "week": 6,
@@ -536,7 +546,7 @@
           {
             "name": "Matt Gay",
             "pos": "K",
-            "since": "64.00",
+            "since": "77.00",
             "started": "12.00"
           }
         ],
@@ -544,11 +554,11 @@
           {
             "name": "Jaguars D/ST",
             "pos": "D/ST",
-            "since": "42.00",
+            "since": "52.00",
             "now_on": "We Suck"
           }
         ],
-        "net": "22.00"
+        "net": "25.00"
       },
       {
         "week": 5,
@@ -557,7 +567,7 @@
           {
             "name": "Jacoby Brissett",
             "pos": "QB",
-            "since": "92.12",
+            "since": "113.64",
             "started": "25.28"
           }
         ],
@@ -565,11 +575,11 @@
           {
             "name": "Justin Herbert",
             "pos": "QB",
-            "since": "80.86",
+            "since": "113.44",
             "now_on": "Free agent"
           }
         ],
-        "net": "11.26"
+        "net": "0.20"
       },
       {
         "week": 5,
@@ -578,7 +588,7 @@
           {
             "name": "Jaguars D/ST",
             "pos": "D/ST",
-            "since": "46.00",
+            "since": "56.00",
             "started": "4.00"
           }
         ],
@@ -590,7 +600,7 @@
             "now_on": "Free agent"
           }
         ],
-        "net": "-7.80"
+        "net": "2.20"
       },
       {
         "week": 5,
@@ -599,19 +609,19 @@
           {
             "name": "Will Reichard",
             "pos": "K",
-            "since": "69.00",
-            "started": "69.00"
+            "since": "75.00",
+            "started": "75.00"
           }
         ],
         "dropped": [
           {
             "name": "Ka'imi Fairbairn",
             "pos": "K",
-            "since": "89.00",
+            "since": "104.00",
             "now_on": "We Suck"
           }
         ],
-        "net": "-20.00"
+        "net": "-29.00"
       },
       {
         "week": 3,
@@ -620,8 +630,8 @@
           {
             "name": "Bryce Young",
             "pos": "QB",
-            "since": "155.48",
-            "started": "155.48"
+            "since": "183.66",
+            "started": "183.66"
           }
         ],
         "dropped": [
@@ -632,7 +642,7 @@
             "now_on": "Free agent"
           }
         ],
-        "net": "155.48"
+        "net": "183.66"
       },
       {
         "week": 3,
@@ -641,7 +651,7 @@
           {
             "name": "Justin Herbert",
             "pos": "QB",
-            "since": "103.16",
+            "since": "135.74",
             "started": "0.00"
           }
         ],
@@ -649,11 +659,11 @@
           {
             "name": "Woody Marks",
             "pos": "RB",
-            "since": "81.60",
+            "since": "90.10",
             "now_on": "Hot Garbage"
           }
         ],
-        "net": "21.56"
+        "net": "45.64"
       },
       {
         "week": 1,
@@ -662,19 +672,19 @@
           {
             "name": "Seahawks D/ST",
             "pos": "D/ST",
-            "since": "105.00",
-            "started": "85.00"
+            "since": "122.00",
+            "started": "102.00"
           }
         ],
         "dropped": [
           {
             "name": "Browns D/ST",
             "pos": "D/ST",
-            "since": "77.00",
-            "now_on": "Free agent"
+            "since": "85.00",
+            "now_on": "Cooking Ws"
           }
         ],
-        "net": "28.00"
+        "net": "37.00"
       }
     ],
     "trades": [
@@ -686,7 +696,7 @@
             "received": [
               "Brock Bowers"
             ],
-            "points": "149.80"
+            "points": "158.30"
           },
           {
             "manager": "Noah Laing",
@@ -704,7 +714,7 @@
         "overall": 1,
         "player": "Bijan Robinson",
         "pos": "RB",
-        "points": "239.20",
+        "points": "253.60",
         "rank": "RB1 → RB4",
         "value": -3,
         "kept": true
@@ -714,9 +724,9 @@
         "overall": 20,
         "player": "Omarion Hampton",
         "pos": "RB",
-        "points": "120.80",
-        "rank": "RB12 → RB23",
-        "value": -11,
+        "points": "133.70",
+        "rank": "RB12 → RB21",
+        "value": -9,
         "kept": true
       },
       {
@@ -734,7 +744,7 @@
         "overall": 40,
         "player": "Tetairoa McMillan",
         "pos": "WR",
-        "points": "186.20",
+        "points": "204.30",
         "rank": "WR18 → WR9",
         "value": 9,
         "kept": true
@@ -754,9 +764,9 @@
         "overall": 60,
         "player": "Carnell Tate",
         "pos": "WR",
-        "points": "143.90",
-        "rank": "WR28 → WR22",
-        "value": 6,
+        "points": "167.10",
+        "rank": "WR28 → WR18",
+        "value": 10,
         "kept": true
       },
       {
@@ -764,7 +774,7 @@
         "overall": 61,
         "player": "Bhayshul Tuten",
         "pos": "RB",
-        "points": "155.80",
+        "points": "169.70",
         "rank": "RB25 → RB18",
         "value": 7,
         "kept": true
@@ -784,7 +794,7 @@
         "overall": 81,
         "player": "Christian Watson",
         "pos": "WR",
-        "points": "220.40",
+        "points": "237.20",
         "rank": "WR35 → WR5",
         "value": 30,
         "kept": true
@@ -804,7 +814,7 @@
         "overall": 101,
         "player": "George Kittle",
         "pos": "TE",
-        "points": "174.40",
+        "points": "185.40",
         "rank": "TE12 → TE3",
         "value": 9,
         "kept": true
@@ -814,9 +824,9 @@
         "overall": 120,
         "player": "Woody Marks",
         "pos": "RB",
-        "points": "95.10",
-        "rank": "RB41 → RB27",
-        "value": 14,
+        "points": "103.60",
+        "rank": "RB41 → RB25",
+        "value": 16,
         "kept": false
       },
       {
@@ -824,9 +834,9 @@
         "overall": 121,
         "player": "Jordan Mason",
         "pos": "RB",
-        "points": "62.50",
-        "rank": "RB42 → RB38",
-        "value": 4,
+        "points": "73.50",
+        "rank": "RB42 → RB37",
+        "value": 5,
         "kept": false
       },
       {
@@ -834,7 +844,7 @@
         "overall": 140,
         "player": "Romeo Doubs",
         "pos": "WR",
-        "points": "62.00",
+        "points": "71.40",
         "rank": "WR56 → WR47",
         "value": 9,
         "kept": true
@@ -844,9 +854,9 @@
         "overall": 141,
         "player": "Ka'imi Fairbairn",
         "pos": "K",
-        "points": "125.00",
-        "rank": "K5 → K2",
-        "value": 3,
+        "points": "140.00",
+        "rank": "K5 → K1",
+        "value": 4,
         "kept": false
       },
       {
@@ -854,55 +864,49 @@
         "overall": 160,
         "player": "Browns D/ST",
         "pos": "D/ST",
-        "points": "77.00",
-        "rank": "D/ST11 → D/ST5",
-        "value": 6,
+        "points": "85.00",
+        "rank": "D/ST11 → D/ST4",
+        "value": 7,
         "kept": false
       }
     ],
     "injuries": [
       {
+        "name": "David Montgomery",
+        "pos": "RB",
+        "status": "Injury Reserve",
+        "missed": 1,
+        "storylines": [
+          "on_ir",
+          "still_out"
+        ]
+      },
+      {
+        "name": "Chris Godwin Jr.",
+        "pos": "WR",
+        "status": "Active",
+        "missed": 1,
+        "storylines": [
+          "returning"
+        ]
+      },
+      {
         "name": "Bhayshul Tuten",
         "pos": "RB",
         "status": "Questionable",
-        "missed": 2,
+        "missed": 0,
         "storylines": [
-          "returning"
+          "returned"
         ]
       },
       {
         "name": "Brock Bowers",
         "pos": "TE",
         "status": "Questionable",
-        "missed": 2,
-        "storylines": [
-          "returning"
-        ]
-      },
-      {
-        "name": "Chris Godwin Jr.",
-        "pos": "WR",
-        "status": "Questionable",
         "missed": 0,
         "storylines": [
-          "newly_injured"
+          "returned"
         ]
-      },
-      {
-        "name": "David Montgomery",
-        "pos": "RB",
-        "status": "Injury Reserve",
-        "missed": 0,
-        "storylines": [
-          "on_ir"
-        ]
-      },
-      {
-        "name": "Christian Watson",
-        "pos": "WR",
-        "status": "Questionable",
-        "missed": 0,
-        "storylines": []
       }
     ]
   }

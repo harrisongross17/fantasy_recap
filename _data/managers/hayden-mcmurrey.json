@@ -14,17 +14,17 @@
   ],
   "playoff_appearances": 3,
   "career": {
-    "record": "88-98",
-    "win_pct": 47.3,
+    "record": "89-98",
+    "win_pct": 47.6,
     "playoff_record": "3-2",
-    "ppg": "110.87"
+    "ppg": "111.11"
   },
   "seasons": [
     {
       "year": 2026,
-      "record": "7-6",
-      "pf": "1587.72",
-      "ppg": "122.13",
+      "record": "8-6",
+      "pf": "1743.46",
+      "ppg": "124.53",
       "finish": "In progress"
     },
     {
@@ -133,11 +133,11 @@
     },
     {
       "opponent": "Jonathan Cooper",
-      "record": "16-10",
-      "win_pct": 61.5,
-      "meetings": 26,
+      "record": "17-10",
+      "win_pct": 63.0,
+      "meetings": 27,
       "playoff_meetings": 0,
-      "last": "2026 wk 1: 150.66–94.66 W",
+      "last": "2026 wk 14: 155.74–124.52 W",
       "current": true
     },
     {
@@ -294,14 +294,14 @@
   },
   "season": {
     "year": 2026,
-    "through_week": 13,
+    "through_week": 14,
     "division": "Whites",
-    "record": "7-6",
+    "record": "8-6",
     "rank": 3,
-    "power_rank": 4,
-    "power_change": -1,
-    "playoff_pct": 66.7,
-    "pf": "1587.72",
+    "power_rank": 2,
+    "power_change": 2,
+    "playoff_pct": 98.8,
+    "pf": "1743.46",
     "weeks": [
       {
         "week": 1,
@@ -432,17 +432,69 @@
         "projected": "128.73",
         "bench": "20.30",
         "bar": 57
+      },
+      {
+        "week": 14,
+        "result": "W",
+        "score": "155.74",
+        "opp": "Jonathan Cooper",
+        "opp_score": "124.52",
+        "projected": "128.11",
+        "bench": "3.50",
+        "bar": 78
       }
     ],
     "luck": {
-      "all_play_record": "65-52",
-      "expected_wins": 7.22,
+      "all_play_record": "74-52",
+      "expected_wins": 8.22,
       "luck": -0.22,
-      "points_against_vs_league_avg": -39.03,
+      "points_against_vs_league_avg": -36.28,
       "wins_below_median": 1,
       "losses_above_median": 2
     },
     "moves": [
+      {
+        "week": 15,
+        "date": "12/16",
+        "added": [
+          {
+            "name": "Chiefs D/ST",
+            "pos": "D/ST",
+            "since": "0.00",
+            "started": "0.00"
+          }
+        ],
+        "dropped": [
+          {
+            "name": "Tank Dell",
+            "pos": "WR",
+            "since": "0.00",
+            "now_on": "Free agent"
+          }
+        ],
+        "net": "0.00"
+      },
+      {
+        "week": 14,
+        "date": "12/10",
+        "added": [
+          {
+            "name": "Browns D/ST",
+            "pos": "D/ST",
+            "since": "8.00",
+            "started": "8.00"
+          }
+        ],
+        "dropped": [
+          {
+            "name": "Texans D/ST",
+            "pos": "D/ST",
+            "since": "5.00",
+            "now_on": "Free agent"
+          }
+        ],
+        "net": "3.00"
+      },
       {
         "week": 12,
         "date": "11/25",
@@ -450,7 +502,7 @@
           {
             "name": "Jacory Croskey-Merritt",
             "pos": "RB",
-            "since": "27.60",
+            "since": "42.00",
             "started": "0.00"
           }
         ],
@@ -458,11 +510,11 @@
           {
             "name": "J.K. Dobbins",
             "pos": "RB",
-            "since": "0.00",
+            "since": "10.70",
             "now_on": "Free agent"
           }
         ],
-        "net": "27.60"
+        "net": "31.30"
       },
       {
         "week": 11,
@@ -471,19 +523,19 @@
           {
             "name": "Cam Little",
             "pos": "K",
-            "since": "31.00",
-            "started": "31.00"
+            "since": "40.00",
+            "started": "40.00"
           }
         ],
         "dropped": [
           {
             "name": "Jason Myers",
             "pos": "K",
-            "since": "19.00",
+            "since": "27.00",
             "now_on": "Free agent"
           }
         ],
-        "net": "12.00"
+        "net": "13.00"
       },
       {
         "week": 10,
@@ -492,7 +544,7 @@
           {
             "name": "Tank Dell",
             "pos": "WR",
-            "since": "27.70",
+            "since": "33.70",
             "started": "5.10"
           }
         ],
@@ -504,7 +556,7 @@
             "now_on": "Free agent"
           }
         ],
-        "net": "7.40"
+        "net": "13.40"
       },
       {
         "week": 9,
@@ -513,7 +565,7 @@
           {
             "name": "Texans D/ST",
             "pos": "D/ST",
-            "since": "37.00",
+            "since": "42.00",
             "started": "37.00"
           }
         ],
@@ -521,11 +573,11 @@
           {
             "name": "Bengals D/ST",
             "pos": "D/ST",
-            "since": "18.00",
+            "since": "32.00",
             "now_on": "Free agent"
           }
         ],
-        "net": "19.00"
+        "net": "10.00"
       },
       {
         "week": 8,
@@ -534,19 +586,19 @@
           {
             "name": "Jonah Coleman",
             "pos": "RB",
-            "since": "105.60",
-            "started": "31.50"
+            "since": "116.50",
+            "started": "42.40"
           }
         ],
         "dropped": [
           {
             "name": "Brian Thomas Jr.",
             "pos": "WR",
-            "since": "24.60",
+            "since": "26.60",
             "now_on": "Free agent"
           }
         ],
-        "net": "81.00"
+        "net": "89.90"
       },
       {
         "week": 8,
@@ -555,7 +607,7 @@
           {
             "name": "Bengals D/ST",
             "pos": "D/ST",
-            "since": "20.00",
+            "since": "34.00",
             "started": "2.00"
           }
         ],
@@ -563,11 +615,11 @@
           {
             "name": "Jets D/ST",
             "pos": "D/ST",
-            "since": "25.00",
-            "now_on": "Free agent"
+            "since": "29.00",
+            "now_on": "Hot Garbage"
           }
         ],
-        "net": "-5.00"
+        "net": "5.00"
       },
       {
         "week": 7,
@@ -576,7 +628,7 @@
           {
             "name": "Jets D/ST",
             "pos": "D/ST",
-            "since": "25.00",
+            "since": "29.00",
             "started": "0.00"
           }
         ],
@@ -584,11 +636,11 @@
           {
             "name": "Colts D/ST",
             "pos": "D/ST",
-            "since": "30.00",
+            "since": "46.00",
             "now_on": "Free agent"
           }
         ],
-        "net": "-5.00"
+        "net": "-17.00"
       },
       {
         "week": 7,
@@ -597,7 +649,7 @@
           {
             "name": "C.J. Stroud",
             "pos": "QB",
-            "since": "129.14",
+            "since": "142.40",
             "started": "16.52"
           }
         ],
@@ -609,7 +661,7 @@
             "now_on": "Free agent"
           }
         ],
-        "net": "122.34"
+        "net": "135.60"
       },
       {
         "week": 6,
@@ -626,11 +678,11 @@
           {
             "name": "Juwan Johnson",
             "pos": "TE",
-            "since": "19.20",
+            "since": "32.20",
             "now_on": "Luke loves monangais"
           }
         ],
-        "net": "-10.10"
+        "net": "-23.10"
       },
       {
         "week": 6,
@@ -639,7 +691,7 @@
           {
             "name": "Colts D/ST",
             "pos": "D/ST",
-            "since": "35.00",
+            "since": "51.00",
             "started": "5.00"
           }
         ],
@@ -647,11 +699,11 @@
           {
             "name": "Jets D/ST",
             "pos": "D/ST",
-            "since": "28.00",
-            "now_on": "Free agent"
+            "since": "32.00",
+            "now_on": "Hot Garbage"
           }
         ],
-        "net": "7.00"
+        "net": "19.00"
       },
       {
         "week": 6,
@@ -668,11 +720,11 @@
           {
             "name": "Jaylen Wright",
             "pos": "RB",
-            "since": "9.30",
+            "since": "24.00",
             "now_on": "Free agent"
           }
         ],
-        "net": "44.50"
+        "net": "29.80"
       },
       {
         "week": 5,
@@ -681,7 +733,7 @@
           {
             "name": "Jets D/ST",
             "pos": "D/ST",
-            "since": "46.00",
+            "since": "50.00",
             "started": "18.00"
           }
         ],
@@ -689,8 +741,8 @@
           {
             "name": "Chiefs D/ST",
             "pos": "D/ST",
-            "since": "63.00",
-            "now_on": "Free agent"
+            "since": "67.00",
+            "now_on": "Cooking Ws"
           }
         ],
         "net": "-17.00"
@@ -702,7 +754,7 @@
           {
             "name": "Juwan Johnson",
             "pos": "TE",
-            "since": "24.80",
+            "since": "37.80",
             "started": "5.60"
           }
         ],
@@ -714,7 +766,7 @@
             "now_on": "Free agent"
           }
         ],
-        "net": "-27.26"
+        "net": "-14.26"
       },
       {
         "week": 4,
@@ -723,7 +775,7 @@
           {
             "name": "Jaylen Wright",
             "pos": "RB",
-            "since": "11.10",
+            "since": "25.80",
             "started": "0.00"
           }
         ],
@@ -731,11 +783,11 @@
           {
             "name": "Kaelon Black",
             "pos": "RB",
-            "since": "47.30",
+            "since": "60.30",
             "now_on": "Free agent"
           }
         ],
-        "net": "-36.20"
+        "net": "-34.50"
       },
       {
         "week": 2,
@@ -744,7 +796,7 @@
           {
             "name": "Chiefs D/ST",
             "pos": "D/ST",
-            "since": "72.00",
+            "since": "76.00",
             "started": "9.00"
           }
         ],
@@ -756,7 +808,7 @@
             "now_on": "Free agent"
           }
         ],
-        "net": "55.00"
+        "net": "59.00"
       },
       {
         "week": 1,
@@ -765,7 +817,7 @@
           {
             "name": "Kaelon Black",
             "pos": "RB",
-            "since": "59.50",
+            "since": "72.50",
             "started": "0.00"
           }
         ],
@@ -777,7 +829,7 @@
             "now_on": "Free agent"
           }
         ],
-        "net": "27.60"
+        "net": "40.60"
       },
       {
         "week": 1,
@@ -794,11 +846,11 @@
           {
             "name": "Tank Dell",
             "pos": "WR",
-            "since": "53.70",
-            "now_on": "Cooking Ws"
+            "since": "59.70",
+            "now_on": "Free agent"
           }
         ],
-        "net": "-21.80"
+        "net": "-27.80"
       }
     ],
     "trades": [],
@@ -808,9 +860,9 @@
         "overall": 10,
         "player": "Justin Jefferson",
         "pos": "WR",
-        "points": "181.60",
-        "rank": "WR6 → WR11",
-        "value": -5,
+        "points": "196.90",
+        "rank": "WR6 → WR10",
+        "value": -4,
         "kept": true
       },
       {
@@ -818,9 +870,9 @@
         "overall": 11,
         "player": "James Cook III",
         "pos": "RB",
-        "points": "221.10",
-        "rank": "RB5 → RB7",
-        "value": -2,
+        "points": "247.80",
+        "rank": "RB5 → RB5",
+        "value": 0,
         "kept": true
       },
       {
@@ -828,9 +880,9 @@
         "overall": 30,
         "player": "Malik Nabers",
         "pos": "WR",
-        "points": "172.10",
-        "rank": "WR13 → WR15",
-        "value": -2,
+        "points": "185.70",
+        "rank": "WR13 → WR14",
+        "value": -1,
         "kept": true
       },
       {
@@ -838,9 +890,9 @@
         "overall": 31,
         "player": "Josh Allen",
         "pos": "QB",
-        "points": "260.40",
-        "rank": "QB1 → QB3",
-        "value": -2,
+        "points": "295.54",
+        "rank": "QB1 → QB2",
+        "value": -1,
         "kept": true
       },
       {
@@ -849,8 +901,8 @@
         "player": "D'Andre Swift",
         "pos": "RB",
         "points": "198.40",
-        "rank": "RB21 → RB10",
-        "value": 11,
+        "rank": "RB21 → RB13",
+        "value": 8,
         "kept": true
       },
       {
@@ -858,7 +910,7 @@
         "overall": 51,
         "player": "Luther Burden III",
         "pos": "WR",
-        "points": "155.60",
+        "points": "169.70",
         "rank": "WR25 → WR17",
         "value": 8,
         "kept": true
@@ -868,7 +920,7 @@
         "overall": 70,
         "player": "Brian Thomas Jr.",
         "pos": "WR",
-        "points": "50.10",
+        "points": "52.10",
         "rank": "WR31 → WR51",
         "value": -20,
         "kept": false
@@ -878,9 +930,9 @@
         "overall": 71,
         "player": "Rico Dowdle",
         "pos": "RB",
-        "points": "64.10",
-        "rank": "RB28 → RB36",
-        "value": -8,
+        "points": "68.60",
+        "rank": "RB28 → RB40",
+        "value": -12,
         "kept": true
       },
       {
@@ -888,9 +940,9 @@
         "overall": 90,
         "player": "Mike Evans",
         "pos": "WR",
-        "points": "127.20",
-        "rank": "WR38 → WR26",
-        "value": 12,
+        "points": "130.00",
+        "rank": "WR38 → WR30",
+        "value": 8,
         "kept": true
       },
       {
@@ -898,9 +950,9 @@
         "overall": 91,
         "player": "Travis Kelce",
         "pos": "TE",
-        "points": "147.20",
-        "rank": "TE11 → TE5",
-        "value": 6,
+        "points": "170.20",
+        "rank": "TE11 → TE4",
+        "value": 7,
         "kept": true
       },
       {
@@ -908,9 +960,9 @@
         "overall": 110,
         "player": "J.K. Dobbins",
         "pos": "RB",
-        "points": "62.50",
-        "rank": "RB37 → RB37",
-        "value": 0,
+        "points": "73.20",
+        "rank": "RB37 → RB38",
+        "value": -1,
         "kept": false
       },
       {
@@ -918,19 +970,19 @@
         "overall": 111,
         "player": "Tank Dell",
         "pos": "WR",
-        "points": "53.70",
+        "points": "59.70",
         "rank": "WR47 → WR50",
         "value": -3,
-        "kept": true
+        "kept": false
       },
       {
         "round": 13,
         "overall": 130,
         "player": "Josh Downs",
         "pos": "WR",
-        "points": "119.20",
-        "rank": "WR54 → WR31",
-        "value": 23,
+        "points": "122.90",
+        "rank": "WR54 → WR33",
+        "value": 21,
         "kept": true
       },
       {
@@ -938,9 +990,9 @@
         "overall": 131,
         "player": "Jason Myers",
         "pos": "K",
-        "points": "96.00",
-        "rank": "K3 → K6",
-        "value": -3,
+        "points": "104.00",
+        "rank": "K3 → K5",
+        "value": -2,
         "kept": false
       },
       {
@@ -968,36 +1020,11 @@
       {
         "name": "D'Andre Swift",
         "pos": "RB",
-        "status": "Questionable",
-        "missed": 0,
+        "status": "Active",
+        "missed": 1,
         "storylines": [
-          "newly_injured"
+          "returning"
         ]
-      },
-      {
-        "name": "Rico Dowdle",
-        "pos": "RB",
-        "status": "Questionable",
-        "missed": 0,
-        "storylines": [
-          "newly_injured"
-        ]
-      },
-      {
-        "name": "Tank Dell",
-        "pos": "WR",
-        "status": "Questionable",
-        "missed": 0,
-        "storylines": [
-          "newly_injured"
-        ]
-      },
-      {
-        "name": "Malik Nabers",
-        "pos": "WR",
-        "status": "Questionable",
-        "missed": 0,
-        "storylines": []
       },
       {
         "name": "Mike Evans",

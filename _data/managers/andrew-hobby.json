@@ -14,17 +14,17 @@
   ],
   "playoff_appearances": 6,
   "career": {
-    "record": "96-90",
-    "win_pct": 51.6,
+    "record": "97-90",
+    "win_pct": 51.9,
     "playoff_record": "3-5",
-    "ppg": "113.19"
+    "ppg": "113.42"
   },
   "seasons": [
     {
       "year": 2026,
-      "record": "7-6",
-      "pf": "1577.48",
-      "ppg": "121.34",
+      "record": "8-6",
+      "pf": "1732.42",
+      "ppg": "123.74",
       "finish": "In progress"
     },
     {
@@ -169,11 +169,11 @@
     },
     {
       "opponent": "Luke Sullivan",
-      "record": "13-7",
-      "win_pct": 65.0,
-      "meetings": 20,
+      "record": "14-7",
+      "win_pct": 66.7,
+      "meetings": 21,
       "playoff_meetings": 0,
-      "last": "2026 wk 4: 109.48–101.66 W",
+      "last": "2026 wk 14: 154.94–129.28 W",
       "current": true
     },
     {
@@ -294,14 +294,14 @@
   },
   "season": {
     "year": 2026,
-    "through_week": 13,
+    "through_week": 14,
     "division": "Whites",
-    "record": "7-6",
+    "record": "8-6",
     "rank": 4,
-    "power_rank": 6,
-    "power_change": -1,
-    "playoff_pct": 67.5,
-    "pf": "1577.48",
+    "power_rank": 5,
+    "power_change": 1,
+    "playoff_pct": 98.6,
+    "pf": "1732.42",
     "weeks": [
       {
         "week": 1,
@@ -432,34 +432,65 @@
         "projected": "109.86",
         "bench": "4.80",
         "bar": 44
+      },
+      {
+        "week": 14,
+        "result": "W",
+        "score": "154.94",
+        "opp": "Luke Sullivan",
+        "opp_score": "129.28",
+        "projected": "124.59",
+        "bench": "12.80",
+        "bar": 77
       }
     ],
     "luck": {
-      "all_play_record": "63-54",
-      "expected_wins": 7.0,
-      "luck": 0.0,
-      "points_against_vs_league_avg": 63.49,
+      "all_play_record": "71-55",
+      "expected_wins": 7.89,
+      "luck": 0.11,
+      "points_against_vs_league_avg": 71.0,
       "wins_below_median": 0,
       "losses_above_median": 2
     },
     "moves": [
       {
-        "week": 14,
-        "date": "12/9",
+        "week": 15,
+        "date": "12/16",
         "added": [
           {
-            "name": "Ka'imi Fairbairn",
-            "pos": "K",
+            "name": "Emmett Johnson",
+            "pos": "RB",
             "since": "0.00",
             "started": "0.00"
           }
         ],
         "dropped": [
           {
-            "name": "Woody Marks",
-            "pos": "RB",
+            "name": "A.J. Brown",
+            "pos": "WR",
             "since": "0.00",
-            "now_on": "Hot Garbage"
+            "now_on": "Free agent"
+          }
+        ],
+        "net": "0.00"
+      },
+      {
+        "week": 15,
+        "date": "12/16",
+        "added": [
+          {
+            "name": "Tre Tucker",
+            "pos": "WR",
+            "since": "0.00",
+            "started": "0.00"
+          }
+        ],
+        "dropped": [
+          {
+            "name": "Chris Boswell",
+            "pos": "K",
+            "since": "0.00",
+            "now_on": "Free agent"
           }
         ],
         "net": "0.00"
@@ -469,21 +500,42 @@
         "date": "12/9",
         "added": [
           {
+            "name": "Ka'imi Fairbairn",
+            "pos": "K",
+            "since": "15.00",
+            "started": "15.00"
+          }
+        ],
+        "dropped": [
+          {
+            "name": "Woody Marks",
+            "pos": "RB",
+            "since": "8.50",
+            "now_on": "Hot Garbage"
+          }
+        ],
+        "net": "6.50"
+      },
+      {
+        "week": 14,
+        "date": "12/9",
+        "added": [
+          {
             "name": "Baker Mayfield",
             "pos": "QB",
-            "since": "0.00",
-            "started": "0.00"
+            "since": "28.24",
+            "started": "28.24"
           }
         ],
         "dropped": [
           {
             "name": "Jalen Coker",
             "pos": "WR",
-            "since": "0.00",
+            "since": "17.00",
             "now_on": "Harrison is  gay"
           }
         ],
-        "net": "0.00"
+        "net": "11.24"
       },
       {
         "week": 13,
@@ -492,7 +544,7 @@
           {
             "name": "Dylan Sampson",
             "pos": "RB",
-            "since": "10.10",
+            "since": "26.20",
             "started": "0.00"
           }
         ],
@@ -500,11 +552,11 @@
           {
             "name": "J.J. McCarthy",
             "pos": "QB",
-            "since": "14.02",
+            "since": "26.16",
             "now_on": "Free agent"
           }
         ],
-        "net": "-3.92"
+        "net": "0.04"
       },
       {
         "week": 13,
@@ -513,7 +565,7 @@
           {
             "name": "RJ Harvey",
             "pos": "RB",
-            "since": "17.60",
+            "since": "32.70",
             "started": "17.60"
           }
         ],
@@ -521,11 +573,11 @@
           {
             "name": "Baker Mayfield",
             "pos": "QB",
-            "since": "19.36",
+            "since": "47.60",
             "now_on": "We Suck"
           }
         ],
-        "net": "-1.76"
+        "net": "-14.90"
       },
       {
         "week": 13,
@@ -534,7 +586,7 @@
           {
             "name": "Chris Boswell",
             "pos": "K",
-            "since": "7.00",
+            "since": "18.00",
             "started": "7.00"
           }
         ],
@@ -542,11 +594,11 @@
           {
             "name": "Jason Sanders",
             "pos": "K",
-            "since": "0.00",
+            "since": "18.00",
             "now_on": "Harrison is  gay"
           }
         ],
-        "net": "7.00"
+        "net": "0.00"
       },
       {
         "week": 12,
@@ -555,8 +607,8 @@
           {
             "name": "Baker Mayfield",
             "pos": "QB",
-            "since": "34.28",
-            "started": "0.00"
+            "since": "62.52",
+            "started": "28.24"
           }
         ],
         "dropped": [],
@@ -569,7 +621,7 @@
           {
             "name": "J.J. McCarthy",
             "pos": "QB",
-            "since": "26.64",
+            "since": "38.78",
             "started": "0.00"
           }
         ],
@@ -584,8 +636,8 @@
           {
             "name": "Devaughn Vele",
             "pos": "WR",
-            "since": "23.70",
-            "now_on": "Hot Garbage"
+            "since": "29.80",
+            "now_on": "Free agent"
           }
         ],
         "net": null
@@ -611,7 +663,7 @@
           {
             "name": "Jason Sanders",
             "pos": "K",
-            "since": "11.00",
+            "since": "29.00",
             "started": "11.00"
           }
         ],
@@ -619,11 +671,11 @@
           {
             "name": "Evan McPherson",
             "pos": "K",
-            "since": "13.00",
-            "now_on": "Free agent"
+            "since": "29.00",
+            "now_on": "Hot Garbage"
           }
         ],
-        "net": "-2.00"
+        "net": "0.00"
       },
       {
         "week": 11,
@@ -632,7 +684,7 @@
           {
             "name": "Evan McPherson",
             "pos": "K",
-            "since": "23.00",
+            "since": "39.00",
             "started": "10.00"
           }
         ],
@@ -640,11 +692,11 @@
           {
             "name": "Matt Gay",
             "pos": "K",
-            "since": "19.00",
+            "since": "32.00",
             "now_on": "Free agent"
           }
         ],
-        "net": "4.00"
+        "net": "7.00"
       },
       {
         "week": 11,
@@ -653,7 +705,7 @@
           {
             "name": "Woody Marks",
             "pos": "RB",
-            "since": "16.70",
+            "since": "25.20",
             "started": "0.00"
           }
         ],
@@ -661,11 +713,11 @@
           {
             "name": "Tutu Atwell",
             "pos": "WR",
-            "since": "2.10",
+            "since": "9.90",
             "now_on": "Free agent"
           }
         ],
-        "net": "14.60"
+        "net": "15.30"
       },
       {
         "week": 11,
@@ -682,11 +734,11 @@
           {
             "name": "Marvin Harrison Jr.",
             "pos": "WR",
-            "since": "25.10",
-            "now_on": "Hot Garbage"
+            "since": "33.90",
+            "now_on": "Free agent"
           }
         ],
-        "net": "-25.10"
+        "net": "-33.90"
       },
       {
         "week": 10,
@@ -695,7 +747,7 @@
           {
             "name": "Tutu Atwell",
             "pos": "WR",
-            "since": "6.20",
+            "since": "14.00",
             "started": "0.00"
           }
         ],
@@ -707,7 +759,7 @@
             "now_on": "Free agent"
           }
         ],
-        "net": "4.40"
+        "net": "12.20"
       },
       {
         "week": 10,
@@ -716,7 +768,7 @@
           {
             "name": "Matt Gay",
             "pos": "K",
-            "since": "27.00",
+            "since": "40.00",
             "started": "8.00"
           }
         ],
@@ -724,11 +776,11 @@
           {
             "name": "Chase McLaughlin",
             "pos": "K",
-            "since": "13.00",
+            "since": "16.00",
             "now_on": "Free agent"
           }
         ],
-        "net": "14.00"
+        "net": "24.00"
       },
       {
         "week": 8,
@@ -737,7 +789,7 @@
           {
             "name": "Chase McLaughlin",
             "pos": "K",
-            "since": "35.00",
+            "since": "38.00",
             "started": "22.00"
           }
         ],
@@ -745,11 +797,11 @@
           {
             "name": "Ka'imi Fairbairn",
             "pos": "K",
-            "since": "50.00",
+            "since": "65.00",
             "now_on": "We Suck"
           }
         ],
-        "net": "-15.00"
+        "net": "-27.00"
       },
       {
         "week": 8,
@@ -758,7 +810,7 @@
           {
             "name": "Jaguars D/ST",
             "pos": "D/ST",
-            "since": "44.00",
+            "since": "54.00",
             "started": "43.00"
           }
         ],
@@ -770,7 +822,7 @@
             "now_on": "Free agent"
           }
         ],
-        "net": "17.30"
+        "net": "27.30"
       },
       {
         "week": 7,
@@ -787,11 +839,11 @@
           {
             "name": "Michael Pittman Jr.",
             "pos": "WR",
-            "since": "6.60",
+            "since": "8.30",
             "now_on": "Free agent"
           }
         ],
-        "net": "1.00"
+        "net": "-0.70"
       },
       {
         "week": 7,
@@ -800,19 +852,19 @@
           {
             "name": "Vikings D/ST",
             "pos": "D/ST",
-            "since": "66.00",
-            "started": "17.00"
+            "since": "79.00",
+            "started": "30.00"
           }
         ],
         "dropped": [
           {
             "name": "Patriots D/ST",
             "pos": "D/ST",
-            "since": "13.00",
+            "since": "24.00",
             "now_on": "Free agent"
           }
         ],
-        "net": "53.00"
+        "net": "55.00"
       },
       {
         "week": 6,
@@ -821,19 +873,19 @@
           {
             "name": "Ka'imi Fairbairn",
             "pos": "K",
-            "since": "72.00",
-            "started": "22.00"
+            "since": "87.00",
+            "started": "37.00"
           }
         ],
         "dropped": [
           {
             "name": "Jake Bates",
             "pos": "K",
-            "since": "60.00",
+            "since": "69.00",
             "now_on": "Saquon Deez Nuts Some Moore"
           }
         ],
-        "net": "12.00"
+        "net": "18.00"
       },
       {
         "week": 6,
@@ -842,7 +894,7 @@
           {
             "name": "Patriots D/ST",
             "pos": "D/ST",
-            "since": "18.00",
+            "since": "29.00",
             "started": "5.00"
           }
         ],
@@ -850,11 +902,11 @@
           {
             "name": "Raiders D/ST",
             "pos": "D/ST",
-            "since": "22.00",
+            "since": "23.00",
             "now_on": "Free agent"
           }
         ],
-        "net": "-4.00"
+        "net": "6.00"
       },
       {
         "week": 5,
@@ -863,7 +915,7 @@
           {
             "name": "Jake Bates",
             "pos": "K",
-            "since": "70.00",
+            "since": "79.00",
             "started": "10.00"
           }
         ],
@@ -871,11 +923,11 @@
           {
             "name": "Chase McLaughlin",
             "pos": "K",
-            "since": "71.00",
+            "since": "74.00",
             "now_on": "Free agent"
           }
         ],
-        "net": "-1.00"
+        "net": "5.00"
       },
       {
         "week": 5,
@@ -884,7 +936,7 @@
           {
             "name": "Marvin Harrison Jr.",
             "pos": "WR",
-            "since": "43.10",
+            "since": "51.90",
             "started": "0.00"
           }
         ],
@@ -898,7 +950,7 @@
           {
             "name": "Raiders D/ST",
             "pos": "D/ST",
-            "since": "16.00",
+            "since": "17.00",
             "started": "-6.00"
           }
         ],
@@ -906,11 +958,11 @@
           {
             "name": "49ers D/ST",
             "pos": "D/ST",
-            "since": "81.00",
+            "since": "92.00",
             "now_on": "Luke loves monangais"
           }
         ],
-        "net": "-65.00"
+        "net": "-75.00"
       },
       {
         "week": 4,
@@ -933,7 +985,7 @@
           {
             "name": "49ers D/ST",
             "pos": "D/ST",
-            "since": "86.00",
+            "since": "97.00",
             "started": "5.00"
           }
         ],
@@ -941,11 +993,11 @@
           {
             "name": "Ravens D/ST",
             "pos": "D/ST",
-            "since": "40.00",
+            "since": "52.00",
             "now_on": "Free agent"
           }
         ],
-        "net": "46.00"
+        "net": "45.00"
       },
       {
         "week": 3,
@@ -954,7 +1006,7 @@
           {
             "name": "Devaughn Vele",
             "pos": "WR",
-            "since": "99.90",
+            "since": "106.00",
             "started": "0.00"
           }
         ],
@@ -962,11 +1014,11 @@
           {
             "name": "Alvin Kamara",
             "pos": "RB",
-            "since": "93.90",
+            "since": "95.40",
             "now_on": "Luke loves monangais"
           }
         ],
-        "net": "6.00"
+        "net": "10.60"
       },
       {
         "week": 3,
@@ -975,7 +1027,7 @@
           {
             "name": "Chase McLaughlin",
             "pos": "K",
-            "since": "85.00",
+            "since": "88.00",
             "started": "36.00"
           }
         ],
@@ -983,11 +1035,11 @@
           {
             "name": "Cairo Santos",
             "pos": "K",
-            "since": "88.00",
-            "now_on": "Hot Garbage"
+            "since": "102.00",
+            "now_on": "Free agent"
           }
         ],
-        "net": "-3.00"
+        "net": "-14.00"
       },
       {
         "week": 2,
@@ -1017,7 +1069,7 @@
           {
             "name": "Cairo Santos",
             "pos": "K",
-            "since": "92.00",
+            "since": "106.00",
             "started": "4.00"
           }
         ],
@@ -1025,11 +1077,11 @@
           {
             "name": "Cameron Dicker",
             "pos": "K",
-            "since": "96.00",
-            "now_on": "Free agent"
+            "since": "101.00",
+            "now_on": "Good Good"
           }
         ],
-        "net": "-4.00"
+        "net": "5.00"
       }
     ],
     "trades": [],
@@ -1039,9 +1091,9 @@
         "overall": 5,
         "player": "Jonathan Taylor",
         "pos": "RB",
-        "points": "205.50",
-        "rank": "RB3 → RB9",
-        "value": -6,
+        "points": "229.00",
+        "rank": "RB3 → RB8",
+        "value": -5,
         "kept": true
       },
       {
@@ -1049,7 +1101,7 @@
         "overall": 16,
         "player": "Derrick Henry",
         "pos": "RB",
-        "points": "189.98",
+        "points": "198.58",
         "rank": "RB9 → RB12",
         "value": -3,
         "kept": true
@@ -1059,9 +1111,9 @@
         "overall": 25,
         "player": "Chris Olave",
         "pos": "WR",
-        "points": "188.40",
-        "rank": "WR10 → WR8",
-        "value": 2,
+        "points": "216.00",
+        "rank": "WR10 → WR7",
+        "value": 3,
         "kept": true
       },
       {
@@ -1069,7 +1121,7 @@
         "overall": 36,
         "player": "Garrett Wilson",
         "pos": "WR",
-        "points": "147.60",
+        "points": "157.20",
         "rank": "WR16 → WR21",
         "value": -5,
         "kept": true
@@ -1089,7 +1141,7 @@
         "overall": 56,
         "player": "Bucky Irving",
         "pos": "RB",
-        "points": "228.60",
+        "points": "238.40",
         "rank": "RB23 → RB6",
         "value": 17,
         "kept": true
@@ -1099,7 +1151,7 @@
         "overall": 65,
         "player": "Sam LaPorta",
         "pos": "TE",
-        "points": "124.60",
+        "points": "130.40",
         "rank": "TE7 → TE8",
         "value": -1,
         "kept": true
@@ -1109,9 +1161,9 @@
         "overall": 76,
         "player": "Michael Pittman Jr.",
         "pos": "WR",
-        "points": "22.50",
-        "rank": "WR33 → WR56",
-        "value": -23,
+        "points": "24.20",
+        "rank": "WR33 → WR55",
+        "value": -22,
         "kept": false
       },
       {
@@ -1120,8 +1172,8 @@
         "player": "Dak Prescott",
         "pos": "QB",
         "points": "271.12",
-        "rank": "QB10 → QB2",
-        "value": 8,
+        "rank": "QB10 → QB4",
+        "value": 6,
         "kept": true
       },
       {
@@ -1149,7 +1201,7 @@
         "overall": 116,
         "player": "Isaiah Likely",
         "pos": "TE",
-        "points": "183.70",
+        "points": "203.30",
         "rank": "TE15 → TE2",
         "value": 13,
         "kept": true
@@ -1159,9 +1211,9 @@
         "overall": 125,
         "player": "Cameron Dicker",
         "pos": "K",
-        "points": "98.00",
-        "rank": "K2 → K5",
-        "value": -3,
+        "points": "103.00",
+        "rank": "K2 → K6",
+        "value": -4,
         "kept": false
       },
       {
@@ -1169,9 +1221,9 @@
         "overall": 136,
         "player": "Alvin Kamara",
         "pos": "RB",
-        "points": "101.10",
-        "rank": "RB45 → RB25",
-        "value": 20,
+        "points": "102.60",
+        "rank": "RB45 → RB28",
+        "value": 17,
         "kept": false
       },
       {
@@ -1179,7 +1231,7 @@
         "overall": 145,
         "player": "Ravens D/ST",
         "pos": "D/ST",
-        "points": "53.00",
+        "points": "65.00",
         "rank": "D/ST6 → D/ST9",
         "value": -3,
         "kept": false
@@ -1189,21 +1241,20 @@
         "overall": 156,
         "player": "Jalen Coker",
         "pos": "WR",
-        "points": "125.20",
-        "rank": "WR58 → WR28",
-        "value": 30,
+        "points": "142.20",
+        "rank": "WR58 → WR27",
+        "value": 31,
         "kept": false
       }
     ],
     "injuries": [
       {
-        "name": "A.J. Brown",
-        "pos": "WR",
-        "status": "Injury Reserve",
-        "missed": 2,
+        "name": "Bucky Irving",
+        "pos": "RB",
+        "status": "Questionable",
+        "missed": 0,
         "storylines": [
-          "on_ir",
-          "still_out"
+          "newly_injured"
         ]
       }
     ]

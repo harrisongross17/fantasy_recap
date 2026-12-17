@@ -13,17 +13,17 @@
   "runner_ups": [],
   "playoff_appearances": 4,
   "career": {
-    "record": "86-100",
-    "win_pct": 46.2,
+    "record": "86-101",
+    "win_pct": 46.0,
     "playoff_record": "4-2",
-    "ppg": "108.32"
+    "ppg": "108.40"
   },
   "seasons": [
     {
       "year": 2026,
-      "record": "8-5",
-      "pf": "1486.86",
-      "ppg": "114.37",
+      "record": "8-6",
+      "pf": "1611.38",
+      "ppg": "115.10",
       "finish": "In progress"
     },
     {
@@ -114,11 +114,11 @@
   "head_to_head": [
     {
       "opponent": "Hayden McMurrey",
-      "record": "10-16",
-      "win_pct": 38.5,
-      "meetings": 26,
+      "record": "10-17",
+      "win_pct": 37.0,
+      "meetings": 27,
       "playoff_meetings": 0,
-      "last": "2026 wk 1: 94.66–150.66 L",
+      "last": "2026 wk 14: 124.52–155.74 L",
       "current": true
     },
     {
@@ -293,14 +293,14 @@
   },
   "season": {
     "year": 2026,
-    "through_week": 13,
+    "through_week": 14,
     "division": "Blacks",
-    "record": "8-5",
+    "record": "8-6",
     "rank": 2,
-    "power_rank": 2,
-    "power_change": 0,
-    "playoff_pct": 87.0,
-    "pf": "1486.86",
+    "power_rank": 3,
+    "power_change": -1,
+    "playoff_pct": 84.9,
+    "pf": "1611.38",
     "weeks": [
       {
         "week": 1,
@@ -431,15 +431,25 @@
         "projected": "122.74",
         "bench": "12.80",
         "bar": 60
+      },
+      {
+        "week": 14,
+        "result": "L",
+        "score": "124.52",
+        "opp": "Hayden McMurrey",
+        "opp_score": "155.74",
+        "projected": "130.17",
+        "bench": "14.94",
+        "bar": 62
       }
     ],
     "luck": {
-      "all_play_record": "62-55",
-      "expected_wins": 6.89,
-      "luck": 1.11,
-      "points_against_vs_league_avg": -88.55,
+      "all_play_record": "67-59",
+      "expected_wins": 7.44,
+      "luck": 0.56,
+      "points_against_vs_league_avg": -54.58,
       "wins_below_median": 3,
-      "losses_above_median": 2
+      "losses_above_median": 3
     },
     "moves": [
       {
@@ -449,7 +459,7 @@
           {
             "name": "Jalen Coker",
             "pos": "WR",
-            "since": "0.00",
+            "since": "17.00",
             "started": "0.00"
           }
         ],
@@ -464,7 +474,7 @@
           {
             "name": "Bengals D/ST",
             "pos": "D/ST",
-            "since": "0.00",
+            "since": "14.00",
             "now_on": "Free agent"
           }
         ],
@@ -477,7 +487,7 @@
           {
             "name": "Justice Hill",
             "pos": "RB",
-            "since": "0.00",
+            "since": "12.90",
             "started": "0.00"
           }
         ],
@@ -491,8 +501,8 @@
           {
             "name": "Jason Sanders",
             "pos": "K",
-            "since": "0.00",
-            "started": "0.00"
+            "since": "18.00",
+            "started": "18.00"
           }
         ],
         "dropped": [],
@@ -506,7 +516,7 @@
           {
             "name": "Dalton Schultz",
             "pos": "TE",
-            "since": "0.00",
+            "since": "6.10",
             "now_on": "Free agent"
           }
         ],
@@ -520,7 +530,7 @@
           {
             "name": "Rachaad White",
             "pos": "RB",
-            "since": "0.00",
+            "since": "3.50",
             "now_on": "Free agent"
           }
         ],
@@ -533,7 +543,7 @@
           {
             "name": "Dalton Schultz",
             "pos": "TE",
-            "since": "15.20",
+            "since": "21.30",
             "started": "2.10"
           }
         ],
@@ -561,7 +571,7 @@
           {
             "name": "Jordan Mason",
             "pos": "RB",
-            "since": "35.60",
+            "since": "46.60",
             "started": "30.90"
           }
         ],
@@ -575,7 +585,7 @@
           {
             "name": "Bengals D/ST",
             "pos": "D/ST",
-            "since": "15.00",
+            "since": "29.00",
             "started": "5.00"
           }
         ],
@@ -589,8 +599,8 @@
           {
             "name": "Buccaneers D/ST",
             "pos": "D/ST",
-            "since": "32.00",
-            "started": "33.00"
+            "since": "41.00",
+            "started": "42.00"
           }
         ],
         "dropped": [],
@@ -604,7 +614,7 @@
           {
             "name": "Jerry Jeudy",
             "pos": "WR",
-            "since": "42.30",
+            "since": "45.80",
             "now_on": "Free agent"
           }
         ],
@@ -618,8 +628,8 @@
           {
             "name": "Texans D/ST",
             "pos": "D/ST",
-            "since": "37.00",
-            "now_on": "Cooking Ws"
+            "since": "42.00",
+            "now_on": "Free agent"
           }
         ],
         "net": null
@@ -674,9 +684,9 @@
         "overall": 3,
         "player": "Ja'Marr Chase",
         "pos": "WR",
-        "points": "233.60",
-        "rank": "WR1 → WR3",
-        "value": -2,
+        "points": "248.60",
+        "rank": "WR1 → WR4",
+        "value": -3,
         "kept": true
       },
       {
@@ -694,9 +704,9 @@
         "overall": 23,
         "player": "Kenneth Walker III",
         "pos": "RB",
-        "points": "215.40",
-        "rank": "RB13 → RB8",
-        "value": 5,
+        "points": "225.90",
+        "rank": "RB13 → RB9",
+        "value": 4,
         "kept": true
       },
       {
@@ -704,9 +714,9 @@
         "overall": 38,
         "player": "Breece Hall",
         "pos": "RB",
-        "points": "90.30",
-        "rank": "RB18 → RB28",
-        "value": -10,
+        "points": "98.90",
+        "rank": "RB18 → RB31",
+        "value": -13,
         "kept": true
       },
       {
@@ -714,9 +724,9 @@
         "overall": 43,
         "player": "Tee Higgins",
         "pos": "WR",
-        "points": "183.70",
-        "rank": "WR21 → WR10",
-        "value": 11,
+        "points": "191.30",
+        "rank": "WR21 → WR12",
+        "value": 9,
         "kept": true
       },
       {
@@ -724,7 +734,7 @@
         "overall": 58,
         "player": "Jayden Daniels",
         "pos": "QB",
-        "points": "160.52",
+        "points": "175.18",
         "rank": "QB3 → QB11",
         "value": -8,
         "kept": true
@@ -734,9 +744,9 @@
         "overall": 63,
         "player": "Kyle Pitts Sr.",
         "pos": "TE",
-        "points": "90.30",
-        "rank": "TE5 → TE13",
-        "value": -8,
+        "points": "97.10",
+        "rank": "TE5 → TE12",
+        "value": -7,
         "kept": true
       },
       {
@@ -744,7 +754,7 @@
         "overall": 78,
         "player": "Harold Fannin Jr.",
         "pos": "TE",
-        "points": "140.40",
+        "points": "156.90",
         "rank": "TE9 → TE6",
         "value": 3,
         "kept": true
@@ -754,7 +764,7 @@
         "overall": 83,
         "player": "Matthew Golden",
         "pos": "WR",
-        "points": "206.40",
+        "points": "231.80",
         "rank": "WR36 → WR6",
         "value": 30,
         "kept": true
@@ -764,9 +774,9 @@
         "overall": 98,
         "player": "Texans D/ST",
         "pos": "D/ST",
-        "points": "66.00",
-        "rank": "D/ST1 → D/ST7",
-        "value": -6,
+        "points": "71.00",
+        "rank": "D/ST1 → D/ST6",
+        "value": -5,
         "kept": false
       },
       {
@@ -775,8 +785,8 @@
         "player": "Brandon Aubrey",
         "pos": "K",
         "points": "114.00",
-        "rank": "K1 → K3",
-        "value": -2,
+        "rank": "K1 → K4",
+        "value": -3,
         "kept": true
       },
       {
@@ -784,7 +794,7 @@
         "overall": 118,
         "player": "Rachaad White",
         "pos": "RB",
-        "points": "78.50",
+        "points": "82.00",
         "rank": "RB40 → RB33",
         "value": 7,
         "kept": false
@@ -804,7 +814,7 @@
         "overall": 138,
         "player": "Patrick Mahomes",
         "pos": "QB",
-        "points": "222.72",
+        "points": "236.64",
         "rank": "QB14 → QB5",
         "value": 9,
         "kept": true
@@ -814,7 +824,7 @@
         "overall": 143,
         "player": "Jerry Jeudy",
         "pos": "WR",
-        "points": "75.40",
+        "points": "78.90",
         "rank": "WR57 → WR44",
         "value": 13,
         "kept": false
@@ -842,26 +852,8 @@
         ]
       },
       {
-        "name": "Tee Higgins",
-        "pos": "WR",
-        "status": "Questionable",
-        "missed": 2,
-        "storylines": [
-          "returning"
-        ]
-      },
-      {
-        "name": "Jayden Daniels",
+        "name": "Patrick Mahomes",
         "pos": "QB",
-        "status": "Questionable",
-        "missed": 0,
-        "storylines": [
-          "newly_injured"
-        ]
-      },
-      {
-        "name": "Kyle Pitts Sr.",
-        "pos": "TE",
         "status": "Questionable",
         "missed": 0,
         "storylines": [
@@ -876,8 +868,8 @@
         "storylines": []
       },
       {
-        "name": "Matthew Golden",
-        "pos": "WR",
+        "name": "Kyle Pitts Sr.",
+        "pos": "TE",
         "status": "Questionable",
         "missed": 0,
         "storylines": []
